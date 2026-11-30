@@ -165,7 +165,7 @@ I will now close with a recap. Any function in extension[^6] can be implemented 
 
 [^5]:  Michael Murez let me know that this is related to a 1981 thought experiment from Ned Block now known as ‘Blockhead’
 
-[^6]:  Throughout I’ve left aside the obvious question of how you would get the extension of the function that you want to execute in the first place (the pairings to write down in the look-up table), without using some constructible-symbol method to compute it. This is the classic generativity argument for constructible-symbol architectures. The point here is that even if you had independent access to the full extension (say, you’re a calculator designer and someone just handed you the multiplication tables out to 8 digits), there’d still be good engineering reasons to opt for a constructible-symbol architecture.  
+[^6]:  Throughout I’ve left aside the obvious question of how you would get the extension of the function that you want to execute in the first place (the pairings to write down in the look-up table), without using some constructible-symbol method to compute it. This is the classic generativity argument for constructible-symbol architectures. The simple point here is that even if you had independent access to the full extension (say, you’re a calculator designer and someone just handed you the multiplication tables out to 8 digits), there’d still be good engineering reasons to opt for a constructible-symbol architecture.  
 
 [^7]:  Thanks to Norbert Hornstein, Bill Idsardi, Masaya Yoshida, Henny Yeung, and Barbu Revencu for very helpful discussion. 
 
