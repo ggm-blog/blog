@@ -5,7 +5,7 @@ author:
   - ellen-lau
 date: "2026-12-01"
 categories: [neuroscience, symbolic-computation]
-draft: true
+draft: false
 # Preview review of the author update committed directly to main.
 nocite: |
   @mccoyetal2026, @marr1982, @pylyshyn1984, @gallistelking2011, @wittgenstein1989, @block1981
