@@ -164,5 +164,5 @@ I will now close with a recap. Any function in extension can be implemented with
 
 [^5]:  Michael Murez let me know that this is related to a 1981 thought experiment from Ned Block now known as ‘Blockhead’
 
-[^6]:  Thanks to Norbert Hornstein, Bill Idsardi, and Masaya Yoshida for helpful discussion. 
+[^6]:  Thanks to Norbert Hornstein, Bill Idsardi, Masaya Yoshida, Henny Yeung, and Barbu Revencu for helpful discussion. 
 
