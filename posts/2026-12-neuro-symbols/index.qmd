@@ -1,6 +1,6 @@
 ---
-title: "Tensor Tension"
-subtitle: "Why neural implementation does not undermine symbolic theories of cognition."
+title: "TITLE"
+subtitle: "<insert subtitle>"
 author:
   - ellen-lau
 date: "2026-12-01"
