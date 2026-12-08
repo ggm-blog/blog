@@ -11,24 +11,28 @@ css: examples.css
 draft: true
 ---
 
-*Island constraints* have an enduring theoretical appeal because they are, in the words of @phillips2013islands2, "obscure and abstract." *Abstract* because the constraints apply to a kind of syntactic dependency, the *filler-gap dependency,* whose surface manifestations differ widely across grammatical contexts, constructions (and languages). And *obscure* because the evidence for the constraints' existence seems like it ought to be hard to put together[^learners]. Here are a few examples of island effects, cases in which a filler-gap dependency's terminating in a particular domain leads to degraded acceptability:
+*Island constraints* have an enduring theoretical appeal because they are, in the words of @phillips2013islands2, "obscure and abstract." *Abstract* because the constraints apply to a kind of syntactic dependency, the *filler-gap dependency,* whose surface manifestations differ widely across grammatical contexts, constructions (and languages). And *obscure* because the evidence for the constraints' existence seems like it ought to be hard to put together[^learners]. 
+
+Here are a few examples of island effects, cases in which a filler-gap dependency's terminating in a particular domain leads to degraded acceptability[^feinschmeck]. 
+
+[^feinschmeck]: Throughout we'll indicate the effect by marking the degraded examples in a pair/set with `??`, indicating our shared judgment of unacceptability. In the spirit of the post, we don't offer any attributions of (un)grammaticality.
 
 ::: {.ex num="(1)"}
-| a. Which painting did Courtney recognize [the only art collector [who could bid on \_\_]]?
+| a. ?? Which painting did Courtney recognize [the only art collector [who could bid on \_\_]]?
 | b. Which painting did Courtney recognize that [only one art collector could bid on \_\_]?
 
 [Relative clause/complex DP v. tensed embedded clause]{.ex-note}
 :::
 
 ::: {.ex num="(2)"}
-| a. Which megaliths did Merlin build ingenious machines [before attempting to quarry \_\_]?
+| a. ?? Which megaliths did Merlin build ingenious machines [before attempting to quarry \_\_]?
 | b. Which megaliths did Merlin [attempt to quarry \_\_] after building ingenious machines?
 
 [Adjunct v. matrix]{.ex-note}
 :::
 
 ::: {.ex num="(3)"}
-| a. Who would [some fresh, hot gossip about \_\_] most delight you?
+| a. ?? Who would [some fresh, hot gossip about \_\_] most delight you?
 | b. Who would you most be delighted by [some fresh, hot gossip about \_\_]?
 
 [Subject v. non-subject]{.ex-note}
@@ -64,9 +68,9 @@ Let's start with a few examples involving filler-gap dependencies into subject (
 
 ::: {.ex num="(4)"}
 | a. Solid waste from the plant appalls the regulators.
-| b. They closed the plant which [solid waste from \_\_] appalls the regulators.
-| c. This (California) plant, [solid waste from \_\_] appalls the regulators.
-| d. Which plant does [solid waste from \_\_] appall the regulators?
+| b. ?? They closed the plant which [solid waste from \_\_] appalls the regulators.
+| c. ?? This (California) plant, [solid waste from \_\_] appalls the regulators.
+| d. ?? Which plant does [solid waste from \_\_] appall the regulators?
 :::
 
 ::: {.ex num="(5)"}
@@ -134,7 +138,7 @@ Does degree of backgroundedness directly determine islandhood or does (some noti
 
 The first step to determining causation is establishing correlation. There has been encouraging progress for subjects but a more systematic approach is needed. Proponents of a discourse-based theory needs to show, at a minimum, that the subjects that allow extraction and those that don't differ with respect to focus/backgroundedness. Proponents of syntactic views need to show that variation correlates with (independently motivated) distinctions in position or syntactic derivation.
 
-On the discourse side, the measurement problem is arguably most concrete. There we want a reliable and appropriately administered test to quantify backgroundedness (or focus) as a construct. Two have been proposed. The first is the *lie test* [@erteschik1973; @erteschik2007]: in a neutral context, it is more felicitous to deny something in focus than something backgrounded. @winckel2025 and @mao2025 use dialogue-based variants, in which the denial takes the form *No, X*. Compare (6), where the object is denied, to (7), where the subject is. The second is the *negation task* [@ambridge2008; @cuneo2023], which asks how strongly a negated sentence still implies the content of a given constituent – in effect, a presupposition (projection) diagnostic.
+On the discourse side, the measurement problem is arguably most concrete. There we want a reliable and appropriately administered test to quantify backgroundedness (or focus) as a construct. Two have been proposed. The first is the *lie test* [@erteschik1973; @erteschik2007]: in a neutral context, it is more felicitous to deny something in focus than something backgrounded. @winckel2025 and @mao2025 use dialogue-based variants, in which the denial takes the form *No, X*. Compare (6), where the object is denied, to (7), where the subject is. 
 
 ::: {.ex num="(6)"}
 | A: The mage liked the chainmail.
@@ -143,8 +147,10 @@ On the discourse side, the measurement problem is arguably most concrete. There 
 
 ::: {.ex num="(7)"}
 | A: The mage liked the chainmail.
-| B: #No, the squire.
+| B: ?? No, the squire.
 :::
+
+The second is the *negation task* [@ambridge2008; @cuneo2023], which asks how strongly a negated sentence still implies the content of a given constituent – in effect, a presupposition (projection) diagnostic.
 
 @chaves2019 propose a related construct: how *relevant* the subject-embedded referent is to the main assertion, though their control – norming the plausibility of their items' declarative counterparts – is a bit more indirect.
 
@@ -258,7 +264,7 @@ The current version(s) of the FBC narrowly regulates focalizing dependencies (wh
 Let's consider a counterexample that's gotten the most attention: subextraction with P-stranding, as in (17a), is judged to be unacceptable, while pied-piping (17b) isn't.
 
 ::: {.ex num="(17)"}
-| a. \*That's the car that [the color of \_\_] pleased the driver.
+| a. ?? That's the car that [the color of \_\_] pleased the driver.
 | b. That's the car of which [the color \_\_] pleased the driver.
 :::
 
@@ -271,8 +277,8 @@ We are unmoved by this explanation because we think (i) English parsers are pret
 Another idea is that sentences like (17) are bad *because* pre-verbal P-stranding is so uncommon. That pre-verbal P-stranding could be rare because extraction from subjects is blocked threatens this argument with circularity, perhaps, but not irremediably so. One version of the idea attributes the difficulty to the low frequency of P-V bigrams. @tollan2027 undertook a corpus search, and found that P-V sequences *do* occur. They're not all that infrequent, all things considered, although, as she argues, they are less frequent pre-verbally: measured against a matched baseline, about 3 times less frequent than post-verbally. We are skeptical that a difference of that size translates into an effect on the order of a subject island effect (though how frequency contrasts translate into acceptability is a murkily understood area). Moving away from the narrow bigram framing, if we really think that parsers are thrown by low-frequency structures, what should we make of the fact that pre-verbal *pied-piping* is also (probably) exceedingly rare? Shouldn't the same frequency-based considerations that block pre-verbal P-stranding apply to pre-verbal pied-piping as in (17b)? Finally, as pointed out in @cartner2026: a general statistical aversion to pre-verbal p-stranding would predict that parasitic gaps like those in (18b) should be judged just as bad as (18a).
 
 ::: {.ex num="(18)"}
-| a. That's the car that [the garish color of \_\_] ruined its appeal.
-| b. That's the car that [the garish color of \_\_] ruined \_\_.
+| a. ?? That's the car which [the garish color of \_\_] ruined its appeal.
+| b. That's the car which [the garish color of \_\_] ruined \_\_.
 :::
 
 This doesn't match our intuition but testing is welcome (cf. @phillips2006 or @chapman2014).
