@@ -4,11 +4,11 @@ subtitle: "Subject island effects and some hidden consensus among competing theo
 author:
   - dave-kush
   - matt-wagers
-date: 2026-12-07
+date: 2026-12-08
 categories: [subject islands, experimental syntax, filler-gap dependencies, grammar]
 bibliography: references.bib
 css: examples.css
-draft: true
+draft: false
 ---
 
 *Island constraints* have an enduring theoretical appeal because they are, in the words of @phillips2013islands2, "obscure and abstract." *Abstract* because the constraints apply to a kind of syntactic dependency, the *filler-gap dependency,* whose surface manifestations differ widely across grammatical contexts, constructions (and languages). And *obscure* because the evidence for the constraints' existence seems like it ought to be hard to put together[^learners]. 
