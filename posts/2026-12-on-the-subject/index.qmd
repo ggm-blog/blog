@@ -1,0 +1,301 @@
+---
+title: "While we're on the subject"
+subtitle: "Subject island effects and some hidden consensus among competing theoretical approaches"
+author:
+  - dave-kush
+  - matt-wagers
+date: 2026-12-08
+categories: [subject islands, experimental syntax, filler-gap dependencies, grammar]
+bibliography: references.bib
+css: examples.css
+draft: false
+---
+
+*Island constraints* have an enduring theoretical appeal because they are, in the words of @phillips2013islands2, "obscure and abstract." *Abstract* because the constraints apply to a kind of syntactic dependency, the *filler-gap dependency,* whose surface manifestations differ widely across grammatical contexts, constructions (and languages). And *obscure* because the evidence for the constraints' existence seems like it ought to be hard to put together[^learners]. 
+
+Here are a few examples of island effects, cases in which a filler-gap dependency's terminating in a particular domain leads to degraded acceptability[^feinschmeck]. 
+
+[^feinschmeck]: Throughout we'll indicate the effect by marking the degraded examples in a pair/set with `??`, indicating our shared judgment of unacceptability. In the spirit of the post, we don't offer any attributions of (un)grammaticality.
+
+::: {.ex num="(1)"}
+| a. ?? Which painting did Courtney recognize [the only art collector [who could bid on \_\_]]?
+| b. Which painting did Courtney recognize that [only one art collector could bid on \_\_]?
+
+[Relative clause/complex DP v. tensed embedded clause]{.ex-note}
+:::
+
+::: {.ex num="(2)"}
+| a. ?? Which megaliths did Merlin build ingenious machines [before attempting to quarry \_\_]?
+| b. Which megaliths did Merlin [attempt to quarry \_\_] after building ingenious machines?
+
+[Adjunct v. matrix]{.ex-note}
+:::
+
+::: {.ex num="(3)"}
+| a. ?? Who would [some fresh, hot gossip about \_\_] most delight you?
+| b. Who would you most be delighted by [some fresh, hot gossip about \_\_]?
+
+[Subject v. non-subject]{.ex-note}
+:::
+
+[^learners]: As with many learning problems, it must begin with noticing absence, and there are many absences to notice. Not that (a) learners have much difficulty getting there: piecing together @perkins2021 with @hirzel2022 suggests that (maybe) 18 months elapses from when non-local wh-dependencies come online to when knowledge of island constraints can be detected; nor that (b) learning algorithms cannot be built to learn island constraints from the input, when they have appropriate biases [e.g., @pearl2013; @dickson2025].
+
+Island effects, and what kind of constraints they imply, have occasioned much spilled ink and understandably: there are a lot of apparent island effects and they occur in environments that are often syntactically complex and usually highly semantically and pragmatically active. This dense empirical terrain is, we think, much of the reason experimental syntax has provided such a successful approach, particularly the decompositional view advocated by @sprouse2007.
+
+In this post, we'd like to react somewhat narrowly to *subject island effects*, which have been the source of a lot of recent debate. For higher-level overview, many excellent reviews exist; one good place to start is Jon Sprouse & Sandra Villata's 2021 chapter in the *Cambridge Handbook of Experimental Syntax* [@sprouse2021].
+
+The subject island effect refers, approximately[^fussing], to the fact that sentences are less acceptable when they contain filler-gap dependencies that terminate in a subject phrase (data coming up below). A number of recent projects have sought to explain subject island effects in discourse functional terms – the key intellectual ancestor being @erteschik1973's original insights. In this thread, we will be touching on a series of papers, some of which we (distributedly) have been involved with.
+
+- @abeille2020 proposed that subjects are islands not for extraction as such but for *focusing*. A focused filler can't be associated with a gap inside a backgrounded subject (the Focus Background Constraint; FBC), which predicts subject island effects in wh-questions but (for them) not in relative clauses. The original proposal was importantly modified by @winckel2025, limiting it to dependencies with gaps specifically.
+- @cuneo2023 offers a related but distinct account: a domain is an island to the extent that its content is backgrounded, whatever construction forms the dependency.
+- @kobzeva2022 tested the construction-specific prediction of the FBC across wh-questions and relative clauses in Norwegian; as did @cartner2026 later for English (adding topicalization). Subject island effects were found in all the environments they tested.
+- Some recent work – @hoot2026 and @stigliano2025 – has appeared on Spanish, where positional issues are frequently argued to be at stake.
+- And very recently, @tollan2027 has responded to @cartner2026 with a commentary arguing that a discourse account remains sufficient.
+
+There is undoubtedly a lot of disagreement about the right way to theorize about the effects but it shouldn't mask that there is also, we think, **considerable consensus** among these papers about the characterization of subject island effects. What is shared is something along the lines the following commitments: that subject phrases are not absolute islands to extraction; that there is principled variation; and most importantly (we think) that the subject island effect is not explained by a *sui generis* constraint, but by one that applies broadly to many types of grammatical domains.
+
+It is worth pointing out that this problem, how it pressures theory construction, what unifications are possible, etc., is – if not broadly known in all communities – well discussed. See, for example, @bianchi2014, @jurka2010, @chomsky2008, @stepanov2007, or even @bach1976. For the curious reader, many good sources approach the structured variability in subject island effects, offering a treasury of thought-provoking counterexamples, starting esp. from @deane1991 but also @kluender2004 and @chaves2013[^processing].
+
+[^fussing]: There are two original sources in the generative grammar tradition. The Sentential Subject Constraint, from @ross1967, specifically about extraction from subjects that were themselves sentences, and the Subject Condition from @chomsky1973.
+
+[^processing]: The papers by @kluender2004 and @chaves2013, and more recently @chaves2019, are also good places to start if you're interested in a view that swings toward a more reductionist account rooted in particular processing effects. That is beyond the scope of this post, which is going to be mainly about the robustness of the effect and the route by which discourse factors mediate. Nonetheless, the idea that the special complexity of subject constituents limits how much computation can take place there finds voice in a lot of places, including @bianchi2014 who link it to the sequence of grammatical computations, and @pritchett1991 before them.
+
+## "Subject" islands
+
+Let's start with a few examples involving filler-gap dependencies into subject (4b–d) v. non-subject phrases (5b–d). (4a) and (5a) illustrate declarative clauses where the argument phrase "solid waste from the plant" appears either in subject position (4) or in an oblique by-phrase (5).
+
+::: {.ex num="(4)"}
+| a. Solid waste from the plant appalls the regulators.
+| b. ?? They closed the plant which [solid waste from \_\_] appalls the regulators.
+| c. ?? This (California) plant, [solid waste from \_\_] appalls the regulators.
+| d. ?? Which plant does [solid waste from \_\_] appall the regulators?
+:::
+
+::: {.ex num="(5)"}
+| a. The regulators are appalled by solid waste from the plant.
+| b. They closed the plant which the regulators are appalled by [solid waste from \_\_].
+| c. This (California) plant, the regulators are appalled by [solid waste from \_\_].
+| d. Which plant are regulators appalled by [solid waste from \_\_]?
+:::
+
+To postulate a constraint that no (single) filler-gap dependency can terminate in the grammatical subject of a clause provides a serviceable first snapshot; but it's a blurry and ultimately misleading picture. It's unclear whether, even at the descriptive level, we should still be using the concept 'subject of a clause' – terminology from traditional grammar which makes little sense in much current theory (even if it's sticky throughout the language sciences).
+
+@mccloskey1997 had this to say (with our emphasis in bold):
+
+> What is the understanding of subjecthood that we are left with in the end? It is composite and derivational. There is no term in the theory of grammar which corresponds to "subject" and, in contrast with theorizing of the 1960's, 1970's and early 1980's, there is no "subject position." The properties that define subjecthood informally are distributed across at least three distinct syntactic positions. A subject is a nominal which has passed through all three positions in its derivational career and **whose properties (referential and formal) must as a consequence be compatible with the various requirements imposed in those positions**.
+
+So assessing both the empirical status and 'cause' of subject effects is challenged from the get-go, essentially, by a sort of collinearity. The category 'subject' is, if not incoherent, at least not unitary; it has many strong but partial correlations to morphology, semantics and pragmatics. For example, the highest argument of a clause anchored by a transitive verb (a "transitive subject") is very commonly an animate agent or cause, often topical and may be variously characterized as categorical, specific, presuppositional, d-linked or referential. So what degrades extraction, exactly?[^grains]
+
+[^grains]: To be clear, it need not be a singular cause. A finer-grained theory, possessed not of monolithic categories, is arguably better equipped to deal with variation within and across linguistic systems. And potentially better equipped to deal with gradience, if/where it exists [e.g., @bianchi2014; @haegeman2014; cf. @greco2017].
+
+## Insula firma
+
+Despite variation among constructions and languages, that the subject island effect can be strong and robust is not really a matter of dispute. If someone hands you a transitive subject in a pre-verbal position, your safest bet is that it will give rise to an island effect.
+
+To get a feel for the experimental data, here is a figure excerpted from @kobzeva2022: it shows that, in Norwegian, filler-gap dependencies into a transitive subject are rated comparatively quite low and that's regardless of whether they are in a relative clause or a wh-question. In this figure, we're looking at density plots of the judgments, and we should pay attention to the dashed-red 'Island' distribution in the 'Long' conditions, and how its offset with respect to the blue 'noIsland' distribution compares to control in the 'Short' conditions (this is the factorial design pioneered by @sprouse2007)[^absolute]. So, in both Norwegian relative clauses and wh questions, a filler-gap dependency into a transitive subject gives rise to a subject island effect.
+
+![Density plots of ratings (Island v. noIsland × Long v. Short) for Norwegian relative clauses and wh-questions. From @kobzeva2022, <https://doi.org/10.3390/languages7030197>, CC BY 4.0.](kobzeva.png){fig-alt="Density plots of acceptability ratings for island and non-island conditions at long and short dependency lengths, for Norwegian relative clauses and wh-questions."}
+
+[^absolute]: We are generally most interested in relative effects, as it is not clear what absolutely high or low values mean outside of specific task and judgment contexts which control how scales are interpreted. But that is a point open to dispute or, more profitably, to continued theory development. See @dillon2021.
+
+To get a view across a number of studies, we can consult @paneda2020 and we excerpt their Figure 1 here. Pay attention to the left-most column ("Subject Islands") and notice the variability but also the consistency. An island effect is represented by a positive score on this scale.
+
+![Island effect sizes across studies and languages; the left-most column shows subject islands. Figure 1 of @paneda2020, <https://doi.org/10.5334/gjgl.1058>, CC BY 4.0.](paneda.png){fig-alt="Island effect sizes from many studies, grouped by island type, with subject islands in the left-most column."}
+
+Accepting that the broadest question – **Are there (any) subject island effects?** – is more or less settled by contemporary experimental syntax, we can move on to where there is less empirical stability. Namely, **is it a function of particular constructions or environments**?
+
+This can mean at least two different things: one, is it a function of the identity, characteristics or position of the subject-like argument itself?; and, two, is it a function of the broader environment in which the filler-gap dependency appears (relative clause, cleft, topicalization, question, etc)?
+
+The first question asks which property of the subject matters: whether it has moved, whether it is an external argument, whether it is presupposed, whether the sentence is construed as being about it. @bianchi2014 review the candidates broadly and @cartner2026 discuss specifically how presupposition and position align. For the contrast between unaccusatives and unergatives (and its interaction with position) in English and in Russian, see @polinsky2013.
+
+The second question is what @abeille2020, @kobzeva2022, @winckel2025, and @cartner2026 have all been interested in. Why should the construction matter? One hypothesis: constructions at the level of relative clauses, topicalizations, questions, etc. have characteristic information structural profiles: a wh-question or a cleft puts the filler in focus, whereas a relative clause does not necessarily do so[^notonetoone]. If what goes wrong in a subject island is a clash between a focused filler and a backgrounded subject, as @abeille2020 and @winckel2025 argue, then the effect should show up in the first kind of construction and not the second. (👀 Now you might want to return to Examples 4 and 5 above and form an impression for yourself.)
+
+[^notonetoone]: The mapping between construction and the filler's IS role is not one-to-one and relative clauses particularly are compatible with multiple kinds of status, including fillers that are backgrounded, topics or in focus. See @cartner2026 or @cuneo2023 for discussion.
+
+@kobzeva2022 & @cartner2026 show that, indeed, there are subject island effects across a variety of constructions, suggesting it's at least *resilient* to much construction-level variation. Here is @cartner2026's Figure 5, which shows a consistently higher island effect, across constructions, when the filler-gap dependency terminates in a subject compared to an object.
+
+![Posterior distributions of the differences between sub-extraction and full extraction by position, faceted by construction. Figure 5 of @cartner2026, <https://doi.org/10.1016/j.cognition.2026.106467>, CC BY 4.0.](cartner.png){fig-alt="Posterior distributions of the sub-extraction minus full-extraction difference for subject and object positions, in separate panels for each construction."}
+
+## Empirical lacunae
+
+But, as we said above, the recent papers share more than their disagreements let on. Nobody in the exchange denies that subjects (or, if you prefer, the constituents shown to give rise to "subject island effects") have a special discourse status OR that they are (sometimes) opaque to extraction. And although we don't accept the construction-based account at the grain size it currently proposes, we agree that there might be correlations at other levels, such as specific instances, or types, of construal [cf. @schwarz2018].
+
+Generally, then, @tollan2027 puts her finger on the most urgent question for us (all): Does discourse map onto syntax, which then enforces the constraint in its generative system, or is the effect a reflection of something that lives outside the syntactic system? Here we recall @mccloskey1997's evocative wording about 'derivational careers': "a subject is a nominal … **whose properties (referential and formal) must as a consequence be compatible with the various requirements imposed in those positions**."
+
+Tollan's own work on extraction from definite objects [@tollan2025] makes the point nicely: there, opacity is a property of DPs in general which comes and goes with how the DP is construed and by their lights nobody would call it a fact about objects. @vincent2022 find much the same thing for English relative clauses, which allow filler-gap dependencies when the DP containing them is non-presupposed. The two papers differ exactly where the question in the text does: Tollan and colleagues take the effect to be semantic-pragmatic, while @vincent2022 are committed to linking presupposition to syntactic position.
+
+To unify the effects of definiteness, presupposition, etc., on opacity, under a single, discourse-functional constraint, they have been tied together under the notion of *backgroundedness* (or something like not-at-issue content). The most ambitious contender is the *Backgrounded Constructions are Islands* framework [@goldberg2006; @ambridge2008], re-articulated as below in @cuneo2023:
+
+> Backgrounded constructions are islands (BCI): Constructions are islands to long-distance dependency constructions to the extent that their content is backgrounded within the domain of the long-distance dependency construction.
+
+The BCI is ambitious because it tries to subsume most island effects (across different constituents and configurations) under a single, discourse constraint without direct reference to syntactic position. Though most tests of the BCI have focused on constituents other than the simple subjects, the constraint should apply to them, too.
+
+Does degree of backgroundedness directly determine islandhood or does (some notion of) syntactic position mediate? More careful empirical work and holistic theory evaluation could help. We offer some thoughts (and critiques) below.
+
+### Discourse measures
+
+The first step to determining causation is establishing correlation. There has been encouraging progress for subjects but a more systematic approach is needed. Proponents of a discourse-based theory needs to show, at a minimum, that the subjects that allow extraction and those that don't differ with respect to focus/backgroundedness. Proponents of syntactic views need to show that variation correlates with (independently motivated) distinctions in position or syntactic derivation.
+
+On the discourse side, the measurement problem is arguably most concrete. There we want a reliable and appropriately administered test to quantify backgroundedness (or focus) as a construct. Two have been proposed. The first is the *lie test* [@erteschik1973; @erteschik2007]: in a neutral context, it is more felicitous to deny something in focus than something backgrounded. @winckel2025 and @mao2025 use dialogue-based variants, in which the denial takes the form *No, X*. Compare (6), where the object is denied, to (7), where the subject is. 
+
+::: {.ex num="(6)"}
+| A: The mage liked the chainmail.
+| B: No, the cloak.
+:::
+
+::: {.ex num="(7)"}
+| A: The mage liked the chainmail.
+| B: ?? No, the squire.
+:::
+
+The second is the *negation task* [@ambridge2008; @cuneo2023], which asks how strongly a negated sentence still implies the content of a given constituent – in effect, a presupposition (projection) diagnostic.
+
+@chaves2019 propose a related construct: how *relevant* the subject-embedded referent is to the main assertion, though their control – norming the plausibility of their items' declarative counterparts – is a bit more indirect.
+
+With a test in hand, then we need to see whether the measure correlates with opacity to extraction. While this hasn't really been done for a wide range of subjects as mentioned above, this is what @cuneo2023 and others have done for other constituents, using different tests. The most recent work we know of that has attempted to draw a connection between a measured value of backgroundedness and acceptability of extraction for subject island effects is @winckel2025. There the authors used their variant of the lie test to measure backgroundedness of subjects and objects in the that-clause of a cleft. Participants judged the naturalness of responses in mini-dialogues like:
+
+::: {.ex num="(8)"}
+| A: It was the train that the teenager boarded. [(target: embedded subject)]{.ex-note}
+| B: No, the old lady.
+:::
+
+::: {.ex num="(9)"}
+| A: It was the teenager that boarded the train. [(target: embedded object)]{.ex-note}
+| B: No, the airplane.
+:::
+
+Participants rated the subject-denying response in (8) as less acceptable on average than the object-denying response in (9). They also compared subject- and object-denying responses to the clefted argument (not shown here), and there found an interaction: subjects were harder to contradict than objects only inside the that-clause (not when clefted). Overall differences were rather small (4.6 v. 4.9 on a 7-pt scale for (8) v. (9))[^effectsize]. Taking the difference as evidence that the subject was more backgrounded than the object, they used the difference to explain why subextraction from a subject should be judged worse with clefting (a focalizing construction) than with relativization. Whether one finds the methods and evidence compelling overall, the study uses an independent measure of subject backgroundedness in its argumentation.
+
+[^effectsize]: It is an open question whether the relatively small difference in rating should be considered strong support for a meaningful difference in backgroundedness, esp. given how large the subject island effects can be. In other words, is it a strong enough lever for the lift? But perhaps the true difference in backgroundedness is larger, and the observed ratings of the subject were inflated due to a confound. The presentation method may not have successfully prevented participants from considering a (non-neutral) alternative reading of the sentences where the subject phrase [a teenager] was focused. This uncertainty highlights the care that will be needed when using these subtle tests in experimental settings. @mao2025 ran a similar test on simple English declaratives and found a difference of about the same size (and none in Mandarin), while concluding that the diagnostic itself is not yet conclusive.
+
+A natural follow-on check could be to test the differences in opacity between unergative and unaccusative subjects [@polinsky2013], which – if backgroundedness is a live explanation of that contrast – would predict that the acceptability of the denial response in (11) should be higher than in (10). See related discussion in @tollan2027.
+
+::: {.ex num="(10)"}
+| A: The man sneezed.
+| B: No, the woman.
+:::
+
+::: {.ex num="(11)"}
+| A: The man arrived.
+| B: No, the woman.
+:::
+
+### Dissociating syntactic measures
+
+Proponents of syntax-mediated views need to show that differences in extractability reliably correlate with independently motivated differences in syntactic derivation. In many cases, this will mean an appeal to 'reconstructed' positions instead of surface subject position. @tollan2027, while expressing skepticism about the prospect of doing so non-stipulatively, herself notes that there are numerous tests that motivate a distinction between the reconstruction sites of unergative and unaccusative subjects. That said, as with the discourse accounts, a truly systematic experimental exploration is still owing.
+
+Some leads though: @bianchi2014 argue that the reading a subject gets (categorical or thetic, a la @kuroda1972 and @ladusaw1994) shows up in places that have nothing to do with extraction, like scope reconstruction, and that the same split predicts where extraction is possible. Relatedly @stigliano2025 note in their Footnote 3 that scope asymmetries are tied to the different subject positions in Spanish, citing @uribe1995. That's the kind of independent motivation for **a correlational approach with other acceptability judgments**: the proposed mediation has to be validated elsewhere. Another possibility is to use antecedent-contained deletion (ACD), as @sichel2018 does in her study of extraction from relative clauses. In all instances, it would be most powerful if we can find judgments that depend on the same construal on a sentence-by-sentence (or participant-wise) basis.
+
+Correlational approaches are probably going to be most revealing if we fail to find a clear correlation between the subject island effect and some measure. We suspect, however, that there will often be clear correlations for both position and any (good) backgroundedness measure. Teasing apart the two theories will be challenging because of the tight link between information structure and syntax. If the influence of backgroundedness is direct, we should be able to manipulate it while holding syntactic position/derivation constant, and backgroundedness differences alone should determine the possibility of sub-extraction. The converse also holds. If syntactic derivation is the determinant of extractability, we should be able to see its influence when backgroundedness/focus is held constant. We think some evidence like that is currently in hand.
+
+First, island effects often specifically arise from filler-**gap** dependencies, but not others. This is curious from a direct discourse standpoint (even though it's built in as an assumption of the BCI). @cartner2026 have an extended discussion of these issues, but we will mention one briefly. In languages like Hebrew, resumptive pronouns appear to obviate subject island effects:
+
+::: {.ex num="(12)"}
+| *ze ha-iš še-[laxšov še-tifgeši (\*\_\_)/oto] yihiye tipši.*
+| 'This is the man that [to think that you'd meet \_\_/him] would be silly.'
+:::
+
+The explanation follows on the syntactic view if the filler-gap dependency is movement-based – and therefore island-sensitive – but the resumptive dependency is not [@sichel2022]. It's less immediately obvious how adding the resumptive could change things at the discourse-level.
+
+@tollan2027's reply, which cites @erteschik1992, notes that Hebrew resumptives prefer an antecedent already known to speaker and addressee, so the resumptive dependency doesn't have the same discourse profile as the gapped one. If that is the right explanation, then it provides a test one can check: give the gap and the pronoun the same discourse-given antecedent and see whether the island effect still tracks the gap.
+
+The second piece of evidence comes from recent work on extraction from pre- and post-verbal subjects in languages like Spanish. @hoot2026 tested the acceptability of wh-extraction from subjects of 'class II psych verbs' (e.g., *emocionar* 'move/thrill', *asustar* 'frighten'), which allow their (theme) subjects to either precede or follow the verb, depending on whether the experiencer co-argument is realized as an accusative DO or a dative IO, as below:
+
+::: {.ex num="(13)"}
+[ACC-experiencer (SVO)]{.ex-note}
+
+::: {.gloss}
+---- ------------ ------------- ---- ------
+Los  temblores    asustan       a    Juan.
+the  earthquakes  frighten.3PL  ACC  Juan
+---- ------------ ------------- ---- ------
+:::
+
+'Earthquakes frighten Juan.'
+:::
+
+::: {.ex num="(14)"}
+[DAT-experiencer (OVS)]{.ex-note}
+
+::: {.gloss}
+---- ----- ------- ------------- ---- ------------
+A    Juan  le      asustan       los  temblores.
+DAT  Juan  CL.DAT  frighten.3PL  the  earthquakes
+---- ----- ------- ------------- ---- ------------
+:::
+
+'Earthquakes frighten Juan.'
+:::
+
+Using a full Sprousian design, Hoot & Ebert tested for island effects in Mexican Spanish with wh-extraction from a pre-verbal subject in (15) compared to matched sentences with post-verbal subjects (16). To control for any lingering, confounding information structure associations with the two different positions, the authors embedded the sentences in short contexts to ensure that the same info was given, presupposed or backgrounded in both conditions. (They also took precautions to control for other factors less germane to this discussion; we'll let you read the paper for more detail.)
+
+::: {.ex num="(15)"}
+::: {.gloss}
+---- ----- --------- ---------- ---- -------- -------- ------ ------------- ---- -------
+¿De  qué   escritor  piensas    que  [varios  cuentos  \_\_]  emocionaron   a    María?
+of   what  writer    think.2SG  C    several  stories         move.PST.3PL  ACC  María
+---- ----- --------- ---------- ---- -------- -------- ------ ------------- ---- -------
+:::
+
+'Which writer do you think several stories by moved María?'
+:::
+
+::: {.ex num="(16)"}
+::: {.gloss}
+---- ----- --------- ---------- ---- ---- ------ ------- ---------- -------- -------- -------
+¿De  qué   escritor  piensas    que  a    María  le      emocionan  [varios  cuentos  \_\_]?
+of   what  writer    think.2SG  C    DAT  María  CL.DAT  move.3PL   several  stories
+---- ----- --------- ---------- ---- ---- ------ ------- ---------- -------- -------- -------
+:::
+
+'Which writer do you think several stories by move María?'
+:::
+
+They find a large island effect for extraction from pre-verbal subjects and a small one (arguably 'subliminal' for those who truck with that sort of categorization) for post-verbal subjects. While not knockdown, the evidence is consistent with syntax having an independent say. See @bianchi2014 for similar, but smaller scale, experimental results. Of course, proponents of backgroundedness-based approaches might object that the pre-verbal subjects were still more backgrounded than the post-verbal ones despite the careful controls. Another clear opportunity to test.
+
+## On not being stranded
+
+We may not be able to disentangle discourse and syntax just yet, but we can identify what we *don't think* are particularly promising lines of explanation. While we're generally congenial to the idea that parsing routines and resource limitations help determine acceptability, we are skeptical of some recent attempts to explain away subject island effect data through appeal to ad hoc processing principles. We illustrate an example from the FBC, but the general point extends beyond the case considered.
+
+The current version(s) of the FBC narrowly regulates focalizing dependencies (wh-, it-clefts), leaving non-focalizing dependencies unconstrained by discourse principles. This would seem to predict that it should be acceptable to have an RC filler-gap dependency into *any* constituent (given the assumption that the RC filler is not focused). This prediction is not borne out, and so requires a patch.
+
+Let's consider a counterexample that's gotten the most attention: subextraction with P-stranding, as in (17a), is judged to be unacceptable, while pied-piping (17b) isn't.
+
+::: {.ex num="(17)"}
+| a. ?? That's the car which [the color of \_\_] pleased the driver.
+| b. That's the car of which [the color \_\_] pleased the driver.
+:::
+
+If the syntactic system can generate (17a), and there is no FBC clash between filler and extraction domain, why is it unacceptable? @abeille2020 blame local parsing ambiguity: the parser initially doesn't know where [car] should be resolved (because of the lack of a fronted preposition)[^contrastingly].
+
+[^contrastingly]: @bianchi2015 suggest that the stranded preposition forces local evaluation of the argument, closing off the possibility of reconstructing in a lower thetic position and thus forcing the categorical reading.
+
+We are unmoved by this explanation because we think (i) English parsers are pretty tolerant of local ambiguities introduced by P-stranding in non-subject environments; and (ii) the preposition clearly indicates the intended gap position. The idea that P-stranding poses a challenge for English speakers but pied-piping doesn't is also at odds with that fact that P-stranding is most frequent and natural in many Englishes (although it is a complex problem to approach, there are register differences, and the gaps in acceptability and frequency may not be huge; @radford2019's recent naturalistic approach to relative clauses is a fascinating place to start).
+
+Another idea is that sentences like (17) are bad *because* pre-verbal P-stranding is so uncommon. That pre-verbal P-stranding could be rare because extraction from subjects is blocked threatens this argument with circularity, perhaps, but not irremediably so. One version of the idea attributes the difficulty to the low frequency of P-V bigrams. @tollan2027 undertook a corpus search, and found that P-V sequences *do* occur. They're not all that infrequent, all things considered, although, as she shows, they are less frequent pre-verbally: measured against a matched baseline, about 3 times less frequent than post-verbally. We are skeptical that a difference of that size translates into an effect on the order of a subject island effect (though how frequency contrasts translate into acceptability is a murkily understood area). Moving away from the narrow bigram framing, if we really think that parsers are thrown by low-frequency structures, what should we make of the fact that pre-verbal *pied-piping* is also (probably) exceedingly rare? Shouldn't the same frequency-based considerations that block pre-verbal P-stranding apply to pre-verbal pied-piping as in (17b)? Finally, as pointed out in @cartner2026: a general statistical aversion to pre-verbal P-stranding would predict that parasitic gaps like those in (18b) be judged just as bad as (18a).
+
+::: {.ex num="(18)"}
+| a. ?? That's the car which [the garish color of \_\_] ruined its appeal.
+| b. That's the car which [the garish color of \_\_] ruined \_\_.
+:::
+
+This doesn't match our intuition but testing is welcome (cf. @phillips2006 or @chapman2014).
+
+All of this put more succinctly: the FBC by itself says relativizing out of a subject should be fine, so (17a) needs some other explanation. The ones on offer are about the parser: either it is briefly unsure where the filler belongs, or it balks at a stranded preposition in an uncommon location. The first is hard to square with a preposition that marks the gap. The second seems to leave pretty narrow ground to stand on.
+
+All that said, we agree with @abeille2020 that the difference between (17a) and (17b) needs an explanation. Our sense, following a line that runs from @bach1976 through @bianchi2014 to @sichel2018, is that these 'counterexamples' are signs that there are multiple structures at play, i.e. that there is a systematic ambiguity. Treating either as a nuisance to be explained away with its own processing story gives up on that systematicity.
+
+## Returning to shore
+
+We've covered a lot of ground (nautical miles?), so we'll summarize our points:
+
+- There is a productive debate about whether subject island effects are best understood as arising directly from discourse constraints or from structural constraints.
+- We pointed out that there is more consensus than is often recognized: no one denies that subject island effects (broadly construed) exist, nor does anyone think that a sui generis constraint is the right formulation.
+- We laid out some suggestions for promising paths forward and what would constitute better experimental support for either side.
+
+We look forward to revisiting the subject in the future.
+
+## References {.unnumbered}
+
+::: {#refs}
+:::

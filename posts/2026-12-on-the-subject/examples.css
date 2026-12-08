@@ -1,0 +1,36 @@
+/* Numbered linguistic examples: ::: {.ex num="(4)"} ... ::: */
+.ex {
+  position: relative;
+  margin: 1.1em 0 1.1em 0.5em;
+  padding-left: 3.2em;
+}
+.ex::before {
+  content: attr(data-num);
+  position: absolute;
+  left: 0;
+  top: 0;
+}
+.ex > p,
+.ex > .line-block,
+.ex > ol { margin-bottom: 0.35em; }
+.ex > ol { padding-left: 1.4em; }
+.ex > ol > li { margin-bottom: 0.15em; }
+.ex .ex-note { font-size: 0.9em; opacity: 0.75; }
+
+/* Interlinear glosses: borderless, word-aligned tables */
+.ex .gloss table,
+.ex .gloss table.table {
+  width: auto;
+  border: none;
+  margin: 0 0 0.2em 0;
+  --bs-table-bg: transparent;
+  --bs-table-striped-bg: transparent;
+}
+.ex .gloss th,
+.ex .gloss td {
+  border: none !important;
+  padding: 0 0.9em 0 0;
+  background: transparent !important;
+  box-shadow: none !important;
+}
+.ex .gloss tr > *:first-child { padding-left: 0; }

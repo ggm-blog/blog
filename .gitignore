@@ -17,3 +17,6 @@ pagefind/             # local pagefind output
 
 # Per-post date gates; generated locally and on Netlify
 /posts/*/_metadata.yml
+
+# Local post inventory export
+/posts.csv
