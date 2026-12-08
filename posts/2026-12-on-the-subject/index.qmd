@@ -261,7 +261,7 @@ We may not be able to disentangle discourse and syntax just yet, but we can iden
 
 The current version(s) of the FBC narrowly regulates focalizing dependencies (wh-, it-clefts), leaving non-focalizing dependencies unconstrained by discourse principles. This would seem to predict that it should be acceptable to have an RC filler-gap dependency into *any* constituent (given the assumption that the RC filler is not focused). This prediction is not borne out, and so requires a patch.
 
-Let's consider a counterexample that's gotten the most attention: subextraction with P-stranding, as in (17a), is judged to be unacceptable, while pied-piping (17b) isn't[^personally].
+Let's consider a counterexample that's gotten the most attention: subextraction with P-stranding, as in (17a), is judged to be unacceptable, while pied-piping (17b) isn't.
 
 ::: {.ex num="(17)"}
 | a. ?? That's the car which [the color of \_\_] pleased the driver.
