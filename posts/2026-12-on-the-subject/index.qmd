@@ -5,7 +5,7 @@ author:
   - dave-kush
   - matt-wagers
 date: 2026-12-07
-categories: [subject islands, experimental syntax, filler-gap dependencies]
+categories: [subject islands, experimental syntax, filler-gap dependencies, grammar]
 bibliography: references.bib
 css: examples.css
 draft: true
@@ -227,7 +227,7 @@ DAT  Juan  CL.DAT  frighten.3PL  the  earthquakes
 'Earthquakes frighten Juan.'
 :::
 
-Using a full Sprousian design, Hoot & Ebert tested for island effects with wh-extraction from a pre-verbal subject in (15) compared to matched sentences with post-verbal subjects (16). To control for any lingering, confounding information structure associations with the two different positions, the authors embedded the sentences in short contexts to ensure that the same info was given, presupposed or backgrounded in both conditions. (They also took precautions to control for other factors less germane to this discussion; we'll let you read the paper for more detail.)
+Using a full Sprousian design, Hoot & Ebert tested for island effects in Mexican Spanish with wh-extraction from a pre-verbal subject in (15) compared to matched sentences with post-verbal subjects (16). To control for any lingering, confounding information structure associations with the two different positions, the authors embedded the sentences in short contexts to ensure that the same info was given, presupposed or backgrounded in both conditions. (They also took precautions to control for other factors less germane to this discussion; we'll let you read the paper for more detail.)
 
 ::: {.ex num="(15)"}
 ::: {.gloss}
@@ -251,7 +251,7 @@ of   what  writer    think.2SG  C    DAT  María  CL.DAT  move.3PL   several  st
 'Which writer do you think several stories by move María?'
 :::
 
-They find a large island effect for extraction from pre-verbal subjects and a small one (arguably 'subliminal' for those who truck with that sort of categorization) for post-verbal subjects. While not knockdown, the evidence is consistent with syntax having an independent say. See @bianchi2014 for similar, but smaller scale experimental results. Of course, proponents of backgroundedness-based approaches might object that the pre-verbal subjects were still more backgrounded than the post-verbal ones despite the careful controls. Another clear opportunity to test.
+They find a large island effect for extraction from pre-verbal subjects and a small one (arguably 'subliminal' for those who truck with that sort of categorization) for post-verbal subjects. While not knockdown, the evidence is consistent with syntax having an independent say. See @bianchi2014 for similar, but smaller scale, experimental results. Of course, proponents of backgroundedness-based approaches might object that the pre-verbal subjects were still more backgrounded than the post-verbal ones despite the careful controls. Another clear opportunity to test.
 
 ## On not being stranded
 
@@ -270,9 +270,9 @@ If the syntactic system can generate (17a), and there is no FBC clash between fi
 
 [^contrastingly]: @bianchi2015 suggest that the stranded preposition forces local evaluation of the argument, closing off the possibility of reconstructing in a lower thetic position and thus forcing the categorical reading.
 
-We are unmoved by this explanation because we think (i) English parsers are pretty tolerant of local ambiguities introduced by P-stranding in non-subject environments; and (ii) the preposition clearly indicates the intended gap position. The idea that P-stranding poses a challenge for English speakers but pied-piping doesn't is also at odds with that fact that p-stranding is most frequent and natural in many Englishes (although it is a complex problem to approach, there are register differences, and the gaps in acceptability and frequency may not be huge; @radford2019's recent naturalistic approach to relative clauses is a fascinating place to start).
+We are unmoved by this explanation because we think (i) English parsers are pretty tolerant of local ambiguities introduced by P-stranding in non-subject environments; and (ii) the preposition clearly indicates the intended gap position. The idea that P-stranding poses a challenge for English speakers but pied-piping doesn't is also at odds with that fact that P-stranding is most frequent and natural in many Englishes (although it is a complex problem to approach, there are register differences, and the gaps in acceptability and frequency may not be huge; @radford2019's recent naturalistic approach to relative clauses is a fascinating place to start).
 
-Another idea is that sentences like (17) are bad *because* pre-verbal P-stranding is so uncommon. That pre-verbal P-stranding could be rare because extraction from subjects is blocked threatens this argument with circularity, perhaps, but not irremediably so. One version of the idea attributes the difficulty to the low frequency of P-V bigrams. @tollan2027 undertook a corpus search, and found that P-V sequences *do* occur. They're not all that infrequent, all things considered, although, as she shows, they are less frequent pre-verbally: measured against a matched baseline, about 3 times less frequent than post-verbally. We are skeptical that a difference of that size translates into an effect on the order of a subject island effect (though how frequency contrasts translate into acceptability is a murkily understood area). Moving away from the narrow bigram framing, if we really think that parsers are thrown by low-frequency structures, what should we make of the fact that pre-verbal *pied-piping* is also (probably) exceedingly rare? Shouldn't the same frequency-based considerations that block pre-verbal P-stranding apply to pre-verbal pied-piping as in (17b)? Finally, as pointed out in @cartner2026: a general statistical aversion to pre-verbal p-stranding would predict that parasitic gaps like those in (18b) be judged just as bad as (18a).
+Another idea is that sentences like (17) are bad *because* pre-verbal P-stranding is so uncommon. That pre-verbal P-stranding could be rare because extraction from subjects is blocked threatens this argument with circularity, perhaps, but not irremediably so. One version of the idea attributes the difficulty to the low frequency of P-V bigrams. @tollan2027 undertook a corpus search, and found that P-V sequences *do* occur. They're not all that infrequent, all things considered, although, as she shows, they are less frequent pre-verbally: measured against a matched baseline, about 3 times less frequent than post-verbally. We are skeptical that a difference of that size translates into an effect on the order of a subject island effect (though how frequency contrasts translate into acceptability is a murkily understood area). Moving away from the narrow bigram framing, if we really think that parsers are thrown by low-frequency structures, what should we make of the fact that pre-verbal *pied-piping* is also (probably) exceedingly rare? Shouldn't the same frequency-based considerations that block pre-verbal P-stranding apply to pre-verbal pied-piping as in (17b)? Finally, as pointed out in @cartner2026: a general statistical aversion to pre-verbal P-stranding would predict that parasitic gaps like those in (18b) be judged just as bad as (18a).
 
 ::: {.ex num="(18)"}
 | a. ?? That's the car which [the garish color of \_\_] ruined its appeal.
