@@ -187,7 +187,7 @@ Correlational approaches are probably going to be most revealing if we fail to f
 First, island effects often specifically arise from filler-**gap** dependencies, but not others. This is curious from a direct discourse standpoint (even though it's built in as an assumption of the BCI). @cartner2026 have an extended discussion of these issues, but we will mention one briefly. In languages like Hebrew, resumptive pronouns appear to obviate subject island effects:
 
 ::: {.ex num="(12)"}
-| *Ze ha-iS Se-[laxSov Se-tifgeSi (\*\_\_)/oto] yihiye tipSi.*
+| *ze ha-iš še-[laxšov še-tifgeši (\*\_\_)/oto] yihiye tipši.*
 | 'This is the man that [to think that you'd meet \_\_/him] would be silly.'
 :::
 
