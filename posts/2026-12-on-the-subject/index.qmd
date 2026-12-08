@@ -261,10 +261,10 @@ We may not be able to disentangle discourse and syntax just yet, but we can iden
 
 The current version(s) of the FBC narrowly regulates focalizing dependencies (wh-, it-clefts), leaving non-focalizing dependencies unconstrained by discourse principles. This would seem to predict that it should be acceptable to have an RC filler-gap dependency into *any* constituent (given the assumption that the RC filler is not focused). This prediction is not borne out, and so requires a patch.
 
-Let's consider a counterexample that's gotten the most attention: subextraction with P-stranding, as in (17a), is judged to be unacceptable, while pied-piping (17b) isn't.
+Let's consider a counterexample that's gotten the most attention: subextraction with P-stranding, as in (17a), is judged to be unacceptable, while pied-piping (17b) isn't[^personally].
 
 ::: {.ex num="(17)"}
-| a. ?? That's the car that [the color of \_\_] pleased the driver.
+| a. ?? That's the car which [the color of \_\_] pleased the driver.
 | b. That's the car of which [the color \_\_] pleased the driver.
 :::
 
@@ -274,7 +274,7 @@ If the syntactic system can generate (17a), and there is no FBC clash between fi
 
 We are unmoved by this explanation because we think (i) English parsers are pretty tolerant of local ambiguities introduced by P-stranding in non-subject environments; and (ii) the preposition clearly indicates the intended gap position. The idea that P-stranding poses a challenge for English speakers but pied-piping doesn't is also at odds with that fact that p-stranding is most frequent and natural in many Englishes (although it is a complex problem to approach, there are register differences, and the gaps in acceptability and frequency may not be huge; @radford2019's recent naturalistic approach to relative clauses is a fascinating place to start).
 
-Another idea is that sentences like (17) are bad *because* pre-verbal P-stranding is so uncommon. That pre-verbal P-stranding could be rare because extraction from subjects is blocked threatens this argument with circularity, perhaps, but not irremediably so. One version of the idea attributes the difficulty to the low frequency of P-V bigrams. @tollan2027 undertook a corpus search, and found that P-V sequences *do* occur. They're not all that infrequent, all things considered, although, as she argues, they are less frequent pre-verbally: measured against a matched baseline, about 3 times less frequent than post-verbally. We are skeptical that a difference of that size translates into an effect on the order of a subject island effect (though how frequency contrasts translate into acceptability is a murkily understood area). Moving away from the narrow bigram framing, if we really think that parsers are thrown by low-frequency structures, what should we make of the fact that pre-verbal *pied-piping* is also (probably) exceedingly rare? Shouldn't the same frequency-based considerations that block pre-verbal P-stranding apply to pre-verbal pied-piping as in (17b)? Finally, as pointed out in @cartner2026: a general statistical aversion to pre-verbal p-stranding would predict that parasitic gaps like those in (18b) should be judged just as bad as (18a).
+Another idea is that sentences like (17) are bad *because* pre-verbal P-stranding is so uncommon. That pre-verbal P-stranding could be rare because extraction from subjects is blocked threatens this argument with circularity, perhaps, but not irremediably so. One version of the idea attributes the difficulty to the low frequency of P-V bigrams. @tollan2027 undertook a corpus search, and found that P-V sequences *do* occur. They're not all that infrequent, all things considered, although, as she shows, they are less frequent pre-verbally: measured against a matched baseline, about 3 times less frequent than post-verbally. We are skeptical that a difference of that size translates into an effect on the order of a subject island effect (though how frequency contrasts translate into acceptability is a murkily understood area). Moving away from the narrow bigram framing, if we really think that parsers are thrown by low-frequency structures, what should we make of the fact that pre-verbal *pied-piping* is also (probably) exceedingly rare? Shouldn't the same frequency-based considerations that block pre-verbal P-stranding apply to pre-verbal pied-piping as in (17b)? Finally, as pointed out in @cartner2026: a general statistical aversion to pre-verbal p-stranding would predict that parasitic gaps like those in (18b) be judged just as bad as (18a).
 
 ::: {.ex num="(18)"}
 | a. ?? That's the car which [the garish color of \_\_] ruined its appeal.
@@ -285,7 +285,7 @@ This doesn't match our intuition but testing is welcome (cf. @phillips2006 or @c
 
 All of this put more succinctly: the FBC by itself says relativizing out of a subject should be fine, so (17a) needs some other explanation. The ones on offer are about the parser: either it is briefly unsure where the filler belongs, or it balks at a stranded preposition in an uncommon location. The first is hard to square with a preposition that marks the gap. The second seems to leave pretty narrow ground to stand on.
 
-All that said, we agree with @abeille2020 that the difference between (17a) and (17b) needs an explanation. Our sense, following a line that runs from @bach1976 through @bianchi2014 to @sichel2018, is that the 'counterexamples' are signs that there are multiple structures at play, i.e. that there is a systematic ambiguity. Treating either as a nuisance to be explained away with its own processing story gives up on that systematicity.
+All that said, we agree with @abeille2020 that the difference between (17a) and (17b) needs an explanation. Our sense, following a line that runs from @bach1976 through @bianchi2014 to @sichel2018, is that these 'counterexamples' are signs that there are multiple structures at play, i.e. that there is a systematic ambiguity. Treating either as a nuisance to be explained away with its own processing story gives up on that systematicity.
 
 ## Returning to shore
 
