@@ -1,7 +1,6 @@
 ---
-title: "What We’re Reading"
-subtitle: "From our reading piles · No. 1"
-description: "A round of reading notes from the Grammars Gone Mental contributors."
+title: "What We’re Reading, No. 1"
+subtitle: "Pile on in the comments!"
 author:
   - brian-dillon
   - tim-hunter
@@ -17,11 +16,11 @@ toc: false
 css: reading.css
 ---
 
-A few things from our reading piles: papers, books, and ideas we’re still turning over. What have you been reading lately? Add your own recommendation in the comments.
+We've all enjoyed getting the blog launched with a view substantive entries; and we've especially enjoyed the lively comment threads.
 
-::: {.reading-draft-note}
-**Editorial preview.** Matt’s and Brian’s contributions come from the supplied draft. The other five entries are invented sample copy for the layout and must be replaced or approved by their contributors before publication.
-:::
+For this week, we wanted to encourage those of you who may be following along to chime in, if you like, and share something you've been reading lately. Be it recent research, or a classic: whatever is making you think, or just enjoy yourself. We lead off below.
+
+This will also be the last entry for December -- so have a peaceful closing of the year, and we'll see you back here in early 2027.
 
 :::: {.reading-entry}
 
@@ -70,20 +69,7 @@ Caplan, S., & Durvasula, K. *The discrete perception of continuous speech*. Prep
 ::: {.reading-panel}
 ## Tim Hunter {#tim-hunter .reading-name}
 
-[Sample copy — awaiting contributor input]{.reading-sample}
-
-**A little computation, a little perspective**
-
-:::::: {.reading-passage}
-
-::::: {.reading-text}
-I’m revisiting Turing’s *On Computable Numbers*. Reading an argument at the point where its vocabulary is still being invented is a good way to slow down. I keep finding myself asking which parts of our own formal machinery are doing explanatory work, and which parts have simply become familiar.
-:::::
-
-::::: {.reading-reference role="note" aria-label="Reading references"}
-Turing, A. M. (1936). On computable numbers, with an application to the Entscheidungsproblem. *Proceedings of the London Mathematical Society, s2-42*(1), 230–265.
-:::::
-::::::
+Lorem ipsum dolor.
 :::
 ::::
 
@@ -96,20 +82,7 @@ Turing, A. M. (1936). On computable numbers, with an application to the Entschei
 ::: {.reading-panel}
 ## Dave Kush {#dave-kush .reading-name}
 
-[Sample copy — awaiting contributor input]{.reading-sample}
-
-**Taking the scenic route through syntax**
-
-:::::: {.reading-passage}
-
-::::: {.reading-text}
-I’ve been rereading bits of *Syntactic Structures*. There is something refreshing about following a compact argument one step at a time, before decades of terminology accumulate around it. My current reading habit is to stop at each example and ask what I would actually have to show an experimental participant.
-:::::
-
-::::: {.reading-reference role="note" aria-label="Reading references"}
-Chomsky, N. (1957). *Syntactic Structures*. Mouton.
-:::::
-::::::
+Lorem ipsum dolor.
 :::
 ::::
 
@@ -122,20 +95,7 @@ Chomsky, N. (1957). *Syntactic Structures*. Mouton.
 ::: {.reading-panel}
 ## Ellen Lau {#ellen-lau .reading-name}
 
-[Sample copy — awaiting contributor input]{.reading-sample}
-
-**What counts as an explanation?**
-
-:::::: {.reading-passage}
-
-::::: {.reading-text}
-David Marr’s *Vision* has been on my desk. I like the invitation to move between the problem a system solves, the representations it uses, and the machinery that implements them. It leaves me wondering where our explanations of language line up across those levels, and where we are quietly changing the question.
-:::::
-
-::::: {.reading-reference role="note" aria-label="Reading references"}
-Marr, D. (1982). *Vision: A Computational Investigation into the Human Representation and Processing of Visual Information*. W. H. Freeman.
-:::::
-::::::
+Lorem ipsum dolor.
 :::
 ::::
 
@@ -148,20 +108,7 @@ Marr, D. (1982). *Vision: A Computational Investigation into the Human Represent
 ::: {.reading-panel}
 ## Laurel Perkins {#laurel-perkins .reading-name}
 
-[Sample copy — awaiting contributor input]{.reading-sample}
-
-**Learning from the everyday**
-
-:::::: {.reading-passage}
-
-::::: {.reading-text}
-Alison Gopnik’s *The Philosophical Baby* is my current change of pace. It’s an invitation to take children’s ordinary exploration seriously. I keep coming back to the gap between what an adult notices in a scene and what a learner might find informative about it—especially when language is part of that scene.
-:::::
-
-::::: {.reading-reference role="note" aria-label="Reading references"}
-Gopnik, A. (2009). *The Philosophical Baby: What Children’s Minds Tell Us About Truth, Love, and the Meaning of Life*. Farrar, Straus and Giroux.
-:::::
-::::::
+Lorem ipsum dolor.
 :::
 ::::
 
@@ -220,19 +167,6 @@ Pawel, M. (2026). *California Dreams: The Making and Remaking of the University 
 ::: {.reading-panel}
 ## Ming Xiang 向明 {#ming-xiang .reading-name}
 
-[Sample copy — awaiting contributor input]{.reading-sample}
-
-**The view from another language**
-
-:::::: {.reading-passage}
-
-::::: {.reading-text}
-I’ve been spending time with *Language Diversity and Thought*, by John Lucy. It makes a good companion for thinking about the relationship between a linguistic contrast and the task we use to study it. I’m collecting questions as I go: what would count as the same comparison across two languages, and whose categories are we starting with?
-:::::
-
-::::: {.reading-reference role="note" aria-label="Reading references"}
-Lucy, J. A. (1992). *Language Diversity and Thought: A Reformulation of the Linguistic Relativity Hypothesis*. Cambridge University Press.
-:::::
-::::::
+Lorem ipsum dolor.
 :::
 ::::
