@@ -32,11 +32,40 @@ A few things from our reading piles: papers, books, and ideas we’re still turn
 ::: {.reading-panel}
 ## Matt Wagers {#matt-wagers .reading-name}
 
+:::::: {.reading-passage}
+
+::::: {.reading-text}
 I’ve been catching up on some loose ends from Psychonomics back in November. One is this paper by Göttmann et al. about estimating model parameters of a particular memory model (M^3) – inspired by a presentation by one of the coauthors (Gidon Frischkorn) on the difficulty of telling apart continuous v. all-or-none models of memory. For that problem, you need time-course data not just response probabilities. Frischkorn also walked through what looks like a really useful R package for estimating these parameters (bmm; co- with Ven Popov).
+:::::
 
+::::: {.reading-reference role="note" aria-label="Reading references"}
+Göttmann, J., Frischkorn, G. T., Oberauer, K., Schaefer, S. B., & Schubert, A. L. (2026). Modeling individual differences in working memory: Subject-level parameter recovery within the Memory Measurement Model framework (M3). *Journal of Mathematical Psychology, 131*, 103015. <https://doi.org/10.1016/j.jmp.2026.103015>
+
+**Software mentioned:** Frischkorn, G. T., & Popov, V. *bmm: Bayesian Measurement Modeling*. [Package documentation](https://venpopov.com/bmm/).
+:::::
+::::::
+
+:::::: {.reading-passage}
+
+::::: {.reading-text}
 Elsewhere in the Oberauer-verse, I was clued in by Yumi Romano – a Ph.D. student here at Santa Cruz – to this recent paper tracing the cause of the protective advantage of focus of attention. This is expressed in the language of ‘retro cues,’ a literature I’ve wanted to understand better. Their findings argue both time-to-decay and interference (at test) are what the retro-cue benefit guards an encoding against. The fortification to interference, interestingly, doesn’t seem to accrue for verbal WM, though (which, in this paradigm, is word to spatial position binding). Something to chew over in thinking about how/whether it’s applicable to language!
+:::::
 
+::::: {.reading-reference role="note" aria-label="Reading references"}
+Hautekiet, C., & Oberauer, K. (2026). Revisiting the retro-cue benefit: Why does focusing attention result in improved memory performance? *Journal of Experimental Psychology: Human Perception and Performance, 52*(9), 1107–1126. <https://doi.org/10.1037/xhp0001428>
+:::::
+::::::
+
+:::::: {.reading-passage}
+
+::::: {.reading-text}
 Outside of ‘work’, I've been talking to everyone about Miriam Pawel’s excellent new history of the University of California: California Dreams. It’s about more than just the institution, and has been a great perspective from which to learn about the history of the state, including sectional differences and the power of farm labor.
+:::::
+
+::::: {.reading-reference role="note" aria-label="Reading references"}
+Pawel, M. (2026). *California Dreams: The Making and Remaking of the University of California*. Bloomsbury. [Publisher’s page](https://www.bloomsbury.com/us/california-dreams-9781639732746/).
+:::::
+::::::
 :::
 ::::
 
@@ -53,7 +82,16 @@ Outside of ‘work’, I've been talking to everyone about Miriam Pawel’s exce
 
 **Lewis on language and convention**
 
+:::::: {.reading-passage}
+
+::::: {.reading-text}
 I’ve been dipping back into David Lewis’s *Convention*. The examples start small, but they keep pushing me toward a bigger question: how much of understanding another person depends on expectations we share without ever spelling them out? It’s useful company for thinking about what a listener brings to a sentence before the sentence even starts.
+:::::
+
+::::: {.reading-reference role="note" aria-label="Reading references"}
+Lewis, D. (1969). *Convention: A Philosophical Study*. Harvard University Press.
+:::::
+::::::
 :::
 ::::
 
@@ -70,7 +108,16 @@ I’ve been dipping back into David Lewis’s *Convention*. The examples start s
 
 **A little computation, a little perspective**
 
+:::::: {.reading-passage}
+
+::::: {.reading-text}
 I’m revisiting Turing’s *On Computable Numbers*. Reading an argument at the point where its vocabulary is still being invented is a good way to slow down. I keep finding myself asking which parts of our own formal machinery are doing explanatory work, and which parts have simply become familiar.
+:::::
+
+::::: {.reading-reference role="note" aria-label="Reading references"}
+Turing, A. M. (1936). On computable numbers, with an application to the Entscheidungsproblem. *Proceedings of the London Mathematical Society, s2-42*(1), 230–265.
+:::::
+::::::
 :::
 ::::
 
@@ -87,7 +134,16 @@ I’m revisiting Turing’s *On Computable Numbers*. Reading an argument at the 
 
 **What counts as an explanation?**
 
+:::::: {.reading-passage}
+
+::::: {.reading-text}
 David Marr’s *Vision* has been on my desk. I like the invitation to move between the problem a system solves, the representations it uses, and the machinery that implements them. It leaves me wondering where our explanations of language line up across those levels, and where we are quietly changing the question.
+:::::
+
+::::: {.reading-reference role="note" aria-label="Reading references"}
+Marr, D. (1982). *Vision: A Computational Investigation into the Human Representation and Processing of Visual Information*. W. H. Freeman.
+:::::
+::::::
 :::
 ::::
 
@@ -104,7 +160,16 @@ David Marr’s *Vision* has been on my desk. I like the invitation to move betwe
 
 **Taking the scenic route through syntax**
 
+:::::: {.reading-passage}
+
+::::: {.reading-text}
 I’ve been rereading bits of *Syntactic Structures*. There is something refreshing about following a compact argument one step at a time, before decades of terminology accumulate around it. My current reading habit is to stop at each example and ask what I would actually have to show an experimental participant.
+:::::
+
+::::: {.reading-reference role="note" aria-label="Reading references"}
+Chomsky, N. (1957). *Syntactic Structures*. Mouton.
+:::::
+::::::
 :::
 ::::
 
@@ -121,7 +186,16 @@ I’ve been rereading bits of *Syntactic Structures*. There is something refresh
 
 **Learning from the everyday**
 
+:::::: {.reading-passage}
+
+::::: {.reading-text}
 Alison Gopnik’s *The Philosophical Baby* is my current change of pace. It’s an invitation to take children’s ordinary exploration seriously. I keep coming back to the gap between what an adult notices in a scene and what a learner might find informative about it—especially when language is part of that scene.
+:::::
+
+::::: {.reading-reference role="note" aria-label="Reading references"}
+Gopnik, A. (2009). *The Philosophical Baby: What Children’s Minds Tell Us About Truth, Love, and the Meaning of Life*. Farrar, Straus and Giroux.
+:::::
+::::::
 :::
 ::::
 
@@ -138,32 +212,15 @@ Alison Gopnik’s *The Philosophical Baby* is my current change of pace. It’s 
 
 **The view from another language**
 
+:::::: {.reading-passage}
+
+::::: {.reading-text}
 I’ve been spending time with *Language Diversity and Thought*, by John Lucy. It makes a good companion for thinking about the relationship between a linguistic contrast and the task we use to study it. I’m collecting questions as I go: what would count as the same comparison across two languages, and whose categories are we starting with?
+:::::
+
+::::: {.reading-reference role="note" aria-label="Reading references"}
+Lucy, J. A. (1992). *Language Diversity and Thought: A Reformulation of the Linguistic Relativity Hypothesis*. Cambridge University Press.
+:::::
+::::::
 :::
 ::::
-
-## References {#references}
-
-### From Matt’s reading
-
-Göttmann, J., Frischkorn, G. T., Oberauer, K., Schaefer, S. B., & Schubert, A. L. (2026). Modeling individual differences in working memory: Subject-level parameter recovery within the Memory Measurement Model framework (M3). *Journal of Mathematical Psychology, 131*, 103015. <https://doi.org/10.1016/j.jmp.2026.103015>
-
-Hautekiet, C., & Oberauer, K. (2026). Revisiting the retro-cue benefit: Why does focusing attention result in improved memory performance? *Journal of Experimental Psychology: Human Perception and Performance, 52*(9), 1107–1126. <https://doi.org/10.1037/xhp0001428>
-
-Pawel, M. (2026). *California Dreams: The Making and Remaking of the University of California*. Bloomsbury. [Publisher’s page](https://www.bloomsbury.com/us/california-dreams-9781639732746/).
-
-**Software mentioned:** Frischkorn, G. T., & Popov, V. *bmm: Bayesian Measurement Modeling*. [Package documentation](https://venpopov.com/bmm/).
-
-### Works used in the sample blurbs
-
-Chomsky, N. (1957). *Syntactic Structures*. Mouton.
-
-Gopnik, A. (2009). *The Philosophical Baby: What Children’s Minds Tell Us About Truth, Love, and the Meaning of Life*. Farrar, Straus and Giroux.
-
-Lewis, D. (1969). *Convention: A Philosophical Study*. Harvard University Press.
-
-Lucy, J. A. (1992). *Language Diversity and Thought: A Reformulation of the Linguistic Relativity Hypothesis*. Cambridge University Press.
-
-Marr, D. (1982). *Vision: A Computational Investigation into the Human Representation and Processing of Visual Information*. W. H. Freeman.
-
-Turing, A. M. (1936). On computable numbers, with an application to the Entscheidungsproblem. *Proceedings of the London Mathematical Society, s2-42*(1), 230–265.

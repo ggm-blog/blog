@@ -45,3 +45,31 @@
   .reading-portrait img { width: 44px; height: 44px; }
   .reading-panel { padding: 1rem; }
 }
+
+/* References stay next to their passage and never overlap following notes. */
+.reading-reference {
+  color: var(--ggm-muted);
+  font-size: .78rem;
+  line-height: 1.5;
+  margin-block: .75rem 1.25rem;
+  padding-left: .85rem;
+  border-left: 1px solid var(--bs-border-color);
+  overflow-wrap: anywhere;
+}
+.reading-reference p { line-height: 1.5; margin-bottom: .8rem; }
+.reading-reference > :last-child,
+.reading-text > :last-child { margin-bottom: 0; }
+.reading-passage + .reading-passage { margin-top: 1rem; }
+@media (min-width: 1400px) {
+  .reading-passage {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 210px;
+    column-gap: 3rem;
+    width: calc(100% + 210px + 3rem);
+  }
+  .reading-text { min-width: 0; }
+  .reading-reference { margin: 0; padding: 0; border: 0; }
+}
+@media print {
+  .reading-reference { font-size: 9pt; }
+}
