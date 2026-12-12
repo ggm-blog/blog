@@ -3,12 +3,12 @@ title: "What We’re Reading"
 subtitle: "From our reading piles · No. 1"
 description: "A round of reading notes from the Grammars Gone Mental contributors."
 author:
-  - matt-wagers
   - brian-dillon
   - tim-hunter
-  - ellen-lau
   - dave-kush
+  - ellen-lau
   - laurel-perkins
+  - matt-wagers
   - ming-xiang
 date: 2026-12-15
 categories: [what we're reading]
@@ -20,54 +20,8 @@ css: reading.css
 A few things from our reading piles: papers, books, and ideas we’re still turning over. What have you been reading lately? Add your own recommendation in the comments.
 
 ::: {.reading-draft-note}
-**Editorial preview.** Matt’s contribution comes from the supplied draft. The other six entries are invented sample copy for the layout and must be replaced or approved by their contributors before publication.
+**Editorial preview.** Matt’s and Brian’s contributions come from the supplied draft. The other five entries are invented sample copy for the layout and must be replaced or approved by their contributors before publication.
 :::
-
-:::: {.reading-entry}
-
-::: {.reading-portrait}
-![](../../assets/authors/matt-wagers.jpg){width=76 height=76 fig-alt=""}
-:::
-
-::: {.reading-panel}
-## Matt Wagers {#matt-wagers .reading-name}
-
-:::::: {.reading-passage}
-
-::::: {.reading-text}
-I’ve been catching up on some loose ends from Psychonomics back in November. One is this paper by Göttmann et al. about estimating model parameters of a particular memory model (M^3) – inspired by a presentation by one of the coauthors (Gidon Frischkorn) on the difficulty of telling apart continuous v. all-or-none models of memory. For that problem, you need time-course data not just response probabilities. Frischkorn also walked through what looks like a really useful R package for estimating these parameters (bmm; co- with Ven Popov).
-:::::
-
-::::: {.reading-reference role="note" aria-label="Reading references"}
-Göttmann, J., Frischkorn, G. T., Oberauer, K., Schaefer, S. B., & Schubert, A. L. (2026). Modeling individual differences in working memory: Subject-level parameter recovery within the Memory Measurement Model framework (M3). *Journal of Mathematical Psychology, 131*, 103015. <https://doi.org/10.1016/j.jmp.2026.103015>
-
-**Software mentioned:** Frischkorn, G. T., & Popov, V. *bmm: Bayesian Measurement Modeling*. [Package documentation](https://venpopov.com/bmm/).
-:::::
-::::::
-
-:::::: {.reading-passage}
-
-::::: {.reading-text}
-Elsewhere in the Oberauer-verse, I was clued in by Yumi Romano – a Ph.D. student here at Santa Cruz – to this recent paper tracing the cause of the protective advantage of focus of attention. This is expressed in the language of ‘retro cues,’ a literature I’ve wanted to understand better. Their findings argue both time-to-decay and interference (at test) are what the retro-cue benefit guards an encoding against. The fortification to interference, interestingly, doesn’t seem to accrue for verbal WM, though (which, in this paradigm, is word to spatial position binding). Something to chew over in thinking about how/whether it’s applicable to language!
-:::::
-
-::::: {.reading-reference role="note" aria-label="Reading references"}
-Hautekiet, C., & Oberauer, K. (2026). Revisiting the retro-cue benefit: Why does focusing attention result in improved memory performance? *Journal of Experimental Psychology: Human Perception and Performance, 52*(9), 1107–1126. <https://doi.org/10.1037/xhp0001428>
-:::::
-::::::
-
-:::::: {.reading-passage}
-
-::::: {.reading-text}
-Outside of ‘work’, I've been talking to everyone about Miriam Pawel’s excellent new history of the University of California: California Dreams. It’s about more than just the institution, and has been a great perspective from which to learn about the history of the state, including sectional differences and the power of farm labor.
-:::::
-
-::::: {.reading-reference role="note" aria-label="Reading references"}
-Pawel, M. (2026). *California Dreams: The Making and Remaking of the University of California*. Bloomsbury. [Publisher’s page](https://www.bloomsbury.com/us/california-dreams-9781639732746/).
-:::::
-::::::
-:::
-::::
 
 :::: {.reading-entry}
 
@@ -78,20 +32,32 @@ Pawel, M. (2026). *California Dreams: The Making and Remaking of the University 
 ::: {.reading-panel}
 ## Brian Dillon {#brian-dillon .reading-name}
 
-[Sample copy — awaiting contributor input]{.reading-sample}
+:::::: {.reading-passage}
 
-**Lewis on language and convention**
+::::: {.reading-text}
+I’ve been (re-)reading Caplan & Durvasula’s preprint The discrete perception of continuous speech. It’s a really interesting read: C&D propose a perceptual framework they call Discrete Sampling that holds that listeners map continuous perceptual input into discrete categorical percepts, but critically, do so according to a stochastic sampling procedure. The picture we’re left with is one that reconciles sensitivity to subcategorical cues in speech perception with apparently categorical interpretations of the input - this is because the underlying architecture is essentially discrete and categorical but implemented via Monte Carlo sampling.
+
+Lots to like here IMHO, but here’s one reason it’s circled back around to the top of my reading list: I’ve been sweet on what RT responses in judgment tasks can tell us for a while now, and one of the things I like most about this paper is how it links that (clear, reliable, replicable, etc. etc.) behavioral footprint in a principled way to the entropy of the internal distribution over the underlying categorical states. One of the things I really liked is that they show that this really has to be linked to the entropy of the internal representational states and not entropy over the behavioral responses in the task.
+
+I think this one is a really really cool article and I feel it opens up some exciting new research directions.
+:::::
+
+::::: {.reading-reference role="note" aria-label="Reading references"}
+Caplan, S., & Durvasula, K. *The discrete perception of continuous speech*. Preprint. [Read the preprint](https://www.psyarxiv.org/preprint/s4ch3/v1).
+:::::
+::::::
 
 :::::: {.reading-passage}
 
 ::::: {.reading-text}
-I’ve been dipping back into David Lewis’s *Convention*. The examples start small, but they keep pushing me toward a bigger question: how much of understanding another person depends on expectations we share without ever spelling them out? It’s useful company for thinking about what a listener brings to a sentence before the sentence even starts.
+(More broadly - for a while now I have absolutely been loving the Many Minds podcast, and I can’t recommend it highly enough. Apologies to anyone who’s had the misfortune of having me talk their ear off about how good it is.)
 :::::
 
 ::::: {.reading-reference role="note" aria-label="Reading references"}
-Lewis, D. (1969). *Convention: A Philosophical Study*. Harvard University Press.
+*Many Minds*. [Podcast archive](https://manyminds.libsyn.com).
 :::::
 ::::::
+
 :::
 ::::
 
@@ -116,32 +82,6 @@ I’m revisiting Turing’s *On Computable Numbers*. Reading an argument at the 
 
 ::::: {.reading-reference role="note" aria-label="Reading references"}
 Turing, A. M. (1936). On computable numbers, with an application to the Entscheidungsproblem. *Proceedings of the London Mathematical Society, s2-42*(1), 230–265.
-:::::
-::::::
-:::
-::::
-
-:::: {.reading-entry}
-
-::: {.reading-portrait}
-![](../../assets/authors/ellen-lau.jpg){width=76 height=76 fig-alt=""}
-:::
-
-::: {.reading-panel}
-## Ellen Lau {#ellen-lau .reading-name}
-
-[Sample copy — awaiting contributor input]{.reading-sample}
-
-**What counts as an explanation?**
-
-:::::: {.reading-passage}
-
-::::: {.reading-text}
-David Marr’s *Vision* has been on my desk. I like the invitation to move between the problem a system solves, the representations it uses, and the machinery that implements them. It leaves me wondering where our explanations of language line up across those levels, and where we are quietly changing the question.
-:::::
-
-::::: {.reading-reference role="note" aria-label="Reading references"}
-Marr, D. (1982). *Vision: A Computational Investigation into the Human Representation and Processing of Visual Information*. W. H. Freeman.
 :::::
 ::::::
 :::
@@ -176,6 +116,32 @@ Chomsky, N. (1957). *Syntactic Structures*. Mouton.
 :::: {.reading-entry}
 
 ::: {.reading-portrait}
+![](../../assets/authors/ellen-lau.jpg){width=76 height=76 fig-alt=""}
+:::
+
+::: {.reading-panel}
+## Ellen Lau {#ellen-lau .reading-name}
+
+[Sample copy — awaiting contributor input]{.reading-sample}
+
+**What counts as an explanation?**
+
+:::::: {.reading-passage}
+
+::::: {.reading-text}
+David Marr’s *Vision* has been on my desk. I like the invitation to move between the problem a system solves, the representations it uses, and the machinery that implements them. It leaves me wondering where our explanations of language line up across those levels, and where we are quietly changing the question.
+:::::
+
+::::: {.reading-reference role="note" aria-label="Reading references"}
+Marr, D. (1982). *Vision: A Computational Investigation into the Human Representation and Processing of Visual Information*. W. H. Freeman.
+:::::
+::::::
+:::
+::::
+
+:::: {.reading-entry}
+
+::: {.reading-portrait}
 ![](../../assets/authors/laurel-perkins.jpg){width=76 height=76 fig-alt=""}
 :::
 
@@ -194,6 +160,52 @@ Alison Gopnik’s *The Philosophical Baby* is my current change of pace. It’s 
 
 ::::: {.reading-reference role="note" aria-label="Reading references"}
 Gopnik, A. (2009). *The Philosophical Baby: What Children’s Minds Tell Us About Truth, Love, and the Meaning of Life*. Farrar, Straus and Giroux.
+:::::
+::::::
+:::
+::::
+
+:::: {.reading-entry}
+
+::: {.reading-portrait}
+![](../../assets/authors/matt-wagers.jpg){width=76 height=76 fig-alt=""}
+:::
+
+::: {.reading-panel}
+## Matt Wagers {#matt-wagers .reading-name}
+
+:::::: {.reading-passage}
+
+::::: {.reading-text}
+I’ve been catching up on some loose ends from Psychonomics back in November. One is Göttmann et al. (2026), which is about estimating model parameters of a continuous memory model (M^3) – spurred by a presentation by one of the coauthors (Gidon Frischkorn) on the difficulty of telling apart continuous v. all-or-none models of memory. For that problem, you need time-course data not just response probabilities. Frischkorn also walked through what looks like a really useful R package for simulation and estimation (bmm; co- with Ven Popov).
+:::::
+
+::::: {.reading-reference role="note" aria-label="Reading references"}
+Göttmann, J., Frischkorn, G. T., Oberauer, K., Schaefer, S. B., & Schubert, A. L. (2026). Modeling individual differences in working memory: Subject-level parameter recovery within the Memory Measurement Model framework (M3). *Journal of Mathematical Psychology, 131*, 103015. <https://doi.org/10.1016/j.jmp.2026.103015>
+
+**Software mentioned:** Frischkorn, G. T., & Popov, V. *bmm: Bayesian Measurement Modeling*. [Package documentation](https://venpopov.com/bmm/).
+:::::
+::::::
+
+:::::: {.reading-passage}
+
+::::: {.reading-text}
+Elsewhere in the Oberauer-verse, I got clued in by Yumi Romano – a Ph.D. student here at Santa Cruz – to Hautekiet & Oberauer (2026), a recent paper investigating the protective advantage of focus-of-attention. This is part of the retro-cue literature, which I’ve wanted to understand better. Their findings point to a role for FoA guarding the encoding against time-to-decay and interference (at test).. The fortification to interference, specifically, doesn’t accrue for *verbal* WM in their paradigm (here, word to spatial position binding). Something to chew over in thinking about how/whether it’s applicable to language!
+:::::
+
+::::: {.reading-reference role="note" aria-label="Reading references"}
+Hautekiet, C., & Oberauer, K. (2026). Revisiting the retro-cue benefit: Why does focusing attention result in improved memory performance? *Journal of Experimental Psychology: Human Perception and Performance, 52*(9), 1107–1126. <https://doi.org/10.1037/xhp0001428>
+:::::
+::::::
+
+:::::: {.reading-passage}
+
+::::: {.reading-text}
+Outside of ‘work’, I've been talking to everyone about Miriam Pawel’s excellent new history of the University of California: California Dreams. It’s about more than just the institution, and has been a great perspective from which to learn about the history of the state, including sectional differences and the power of farm labor.
+:::::
+
+::::: {.reading-reference role="note" aria-label="Reading references"}
+Pawel, M. (2026). *California Dreams: The Making and Remaking of the University of California*. Bloomsbury. [Publisher’s page](https://www.bloomsbury.com/us/california-dreams-9781639732746/).
 :::::
 ::::::
 :::
