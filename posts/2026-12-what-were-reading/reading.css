@@ -1,0 +1,47 @@
+/* Portraits and softly rounded panels suggest a conversation without tails. */
+.reading-entry {
+  display: grid;
+  grid-template-columns: 76px minmax(0, 1fr);
+  gap: 1.25rem;
+  align-items: start;
+  margin-block: 2rem;
+  break-inside: avoid;
+}
+.reading-portrait { padding-top: .8rem; }
+.reading-portrait p { margin: 0; }
+.reading-portrait img {
+  display: block;
+  width: 76px;
+  height: 76px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 2px solid var(--bs-border-color);
+}
+.reading-panel {
+  min-width: 0;
+  padding: 1.3rem 1.6rem;
+  background: var(--ggm-surface);
+  border: 1px solid var(--bs-border-color);
+  border-radius: .35rem 1.25rem 1.25rem 1.25rem;
+}
+.reading-panel h2.reading-name {
+  margin: 0 0 .7rem;
+  padding: 0;
+  border: 0;
+  font-size: 1.05rem;
+  color: var(--bs-link-color);
+}
+.reading-panel > :last-child { margin-bottom: 0; }
+.reading-sample { font: .78rem/1.4 var(--bs-font-sans-serif); color: var(--ggm-muted); }
+.reading-draft-note {
+  padding: .8rem 1rem;
+  border-left: 3px solid var(--bs-link-color);
+  color: var(--ggm-muted);
+  font-size: .9rem;
+}
+.reading-draft-note p { margin: 0; }
+@media (max-width: 540px) {
+  .reading-entry { grid-template-columns: 44px minmax(0, 1fr); gap: .65rem; margin-block: 1.4rem; }
+  .reading-portrait img { width: 44px; height: 44px; }
+  .reading-panel { padding: 1rem; }
+}
