@@ -14,6 +14,7 @@ categories: [what we're reading]
 draft: true
 toc: false
 css: reading.css
+include-after-body: editorial-byline.html
 ---
 
 We've all enjoyed getting this blog launched with a few chunky posts; but we've especially enjoyed the lively comment threads.
@@ -39,6 +40,14 @@ I think this one is a really really cool article and I feel it opens up some exc
 
 (More broadly - for a while now I have absolutely been loving the [Many Minds](https://manyminds.libsyn.com) podcast, and I can’t recommend it highly enough. Apologies to anyone who’s had the misfortune of having me talk their ear off about how good it is.)
 :::
+
+::: {.reading-references role="note" aria-label="References for this contribution"}
+
+Caplan, S., & Durvasula, K. *The discrete perception of continuous speech*. Preprint. [Read the preprint](https://www.psyarxiv.org/preprint/s4ch3/v1).
+
+*Many Minds*. [Podcast archive](https://manyminds.libsyn.com).
+:::
+
 ::::
 
 :::: {.reading-entry}
@@ -69,6 +78,18 @@ Brian put me on to [Many Minds](https://manyminds.libsyn.com) a while back, whic
 
 Outside of work I’ve been working my way through Robert Caro’s classic, The Power Broker, about Robert Moses’ Machiavellian multi-decade reign over public works in New York City and State. The book is a fantastic read (and a fantastic doorstop), but it’s slow-going because of Caro’s unrelenting commitment to detail.
 :::
+
+::: {.reading-references role="note" aria-label="References for this contribution"}
+
+Chirimuuta, M. (2026). Neuromorphic computing and practical medium dependence. Philosophy of AI, 2, 43-60.
+
+Haueis, P., & Colaço, D. (2026). Metabolic considerations for cognitive modeling. Behavioral and Brain Sciences, 49, e453.
+
+Robert Caro. *The Power Broker*.
+
+*Many Minds*. [Podcast archive](https://manyminds.libsyn.com).
+:::
+
 ::::
 
 :::: {.reading-entry}
@@ -84,6 +105,16 @@ A few weeks ago Luca Bonatti generously let me crash a workshop of people doing 
 
 On the lighter side, since I'm in Spain this year I've been taking the opportunity to study a bit on the life and work of the great neuroscientist Ramon y Cajal; there's a lovely old [10-part miniseries](https://www.youtube.com/watch?v=RM1k9rxGkYg&list=PLNBgLeqw6lxeFLS8R0ZzxzlxQvFcZ-BBQ) on his life that's a good training for my limited Spanish. I think a lot these days about why the neural net metaphor for the brain became so dominant, and as a number of people have pointed out, there's something strange about that having happened right after Ramon y Cajal famously waged a successful and Nobel-prize-winning battle against pretty much the same idea at the physical level, showing that neurons do not fuse together to form a continuous net. This has made me curious about whether anywhere in his writing Cajal speculated about neuron-to-neuron communication and/or single-neuron computation–not being contaminated by the neural-net orthodoxy that emerged in neuroscience soon after.
 :::
+
+::: {.reading-references role="note" aria-label="References for this contribution"}
+
+David Lobina: [connectives](https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2022.962099/full), [further work on connectives](https://link.springer.com/article/10.1007/s10988-022-09359-w), and [recursion](https://bioling.psychopen.eu/index.php/bioling/article/download/8839/8033).
+
+Bell (1996). [Paper on Frege’s dilemma](https://www.jstor.org/stable/2108384).
+
+Ramón y Cajal. [Ten-part miniseries](https://www.youtube.com/watch?v=RM1k9rxGkYg&list=PLNBgLeqw6lxeFLS8R0ZzxzlxQvFcZ-BBQ).
+:::
+
 ::::
 
 :::: {.reading-entry}
@@ -116,6 +147,16 @@ Elsewhere in the Oberauer-verse, I’ve been pondering Hautekiet & Oberauer (202
 
 Outside of ‘work’, I've been talking to everyone about Miriam Pawel’s excellent new history of the University of California: [California Dreams](https://bookshop.org/p/books/california-dreams-the-making-and-remaking-of-the-university-of-california-miriam-pawel/73aac01bf5a359fb). It’s about more than just the institution, and has been a great perspective from which to learn about the history of the state, including sectional differences and the power of farm labor.
 :::
+
+::: {.reading-references role="note" aria-label="References for this contribution"}
+
+Göttmann, J., Frischkorn, G. T., Oberauer, K., Schaefer, S. B., & Schubert, A. L. (2026). Modeling individual differences in working memory: Subject-level parameter recovery within the Memory Measurement Model framework (M3). Journal of Mathematical Psychology, 131, 103015.
+
+Hautekiet, C., & Oberauer, K. (2026). Revisiting the retro-cue benefit: Why does focusing attention result in improved memory performance? Journal of Experimental Psychology: Human Perception and Performance, 52(9), 1107–1126. [Article](https://doi.org/10.1037/xhp0001428)
+
+Pawel, M. (2026). *California Dreams: The Making and Remaking of the University of California*. Bloomsbury. [Publisher’s page](https://www.bloomsbury.com/us/california-dreams-9781639732746/).
+:::
+
 ::::
 
 :::: {.reading-entry}
@@ -135,18 +176,10 @@ The effect at the subject-predicate boundary is particularly interesting to me. 
 
 Non-linguistics-wise, since I have been following lots of table-tennis games recently, I have been intrigued by the parallels between playing table tennis and linguistic processing :) It is a sport that requires making split-second decisions (cf. the speed of linguistic processing), coordinating predictive judgments about how the opponent will act (cf. predictive processing and pragmatic inferences about conversational partners), and observing the spin, speed, power, and trajectory of the ball (cf. processing perceptual linguistic input), while simultaneously planning a response by putting together the footwork and the muscle-chain coordination of the leg, back, arm, wrist, and hand (cf. speech planning and motor control). Some people may say this is just muscle memory for athletes, but it feels like much more than that. Surprisingly (or maybe not so surprisingly), I couldn't find much discussion of this though.
 :::
+
+::: {.reading-references role="note" aria-label="References for this contribution"}
+
+Zou, Poeppel & Ding (2026). [Article](https://www.nature.com/articles/s41593-026-02272-6#Sec41).
+:::
+
 ::::
-
-## References
-
-Caplan, S., & Durvasula, K. *The discrete perception of continuous speech*. Preprint. [Read the preprint](https://www.psyarxiv.org/preprint/s4ch3/v1).
-
-Chirimuuta, M. (2026). Neuromorphic computing and practical medium dependence. Philosophy of AI, 2, 43-60.
-
-Göttmann, J., Frischkorn, G. T., Oberauer, K., Schaefer, S. B., & Schubert, A. L. (2026). Modeling individual differences in working memory: Subject-level parameter recovery within the Memory Measurement Model framework (M3). Journal of Mathematical Psychology, 131, 103015.
-
-Haueis, P., & Colaço, D. (2026). Metabolic considerations for cognitive modeling. Behavioral and Brain Sciences, 49, e453.
-
-Hautekiet, C., & Oberauer, K. (2026). Revisiting the retro-cue benefit: Why does focusing attention result in improved memory performance? Journal of Experimental Psychology: Human Perception and Performance, 52(9), 1107–1126. https://doi.org/10.1037/xhp0001428
-
-Pawel, M. (2026). *California Dreams: The Making and Remaking of the University of California*. Bloomsbury. [Publisher’s page](https://www.bloomsbury.com/us/california-dreams-9781639732746/).

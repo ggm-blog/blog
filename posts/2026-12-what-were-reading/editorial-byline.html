@@ -1,0 +1,20 @@
+<!-- Opt-in display alias for this team-authored post. Author/citation metadata
+     still records every individual; other posts retain their normal bylines. -->
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  const title = document.getElementById('title-block-header');
+  if (!title) return;
+  for (const heading of title.querySelectorAll('.quarto-title-meta-heading')) {
+    if (!/^authors?$/i.test(heading.textContent.trim())) continue;
+    const contents = heading.parentElement.querySelector('.quarto-title-meta-contents');
+    if (!contents) continue;
+    const link = document.createElement('a');
+    link.href = '../../contributors.html';
+    link.textContent = 'The Editorial Team';
+    const paragraph = document.createElement('p');
+    paragraph.append(link);
+    contents.replaceChildren(paragraph);
+    heading.textContent = 'Author';
+  }
+});
+</script>
