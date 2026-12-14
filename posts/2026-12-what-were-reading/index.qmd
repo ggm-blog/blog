@@ -12,7 +12,7 @@ author:
 date: 2026-12-15
 categories: [what we're reading]
 draft: true
-toc: false
+toc: true
 css: reading.css
 include-after-body: editorial-byline.html
 ---
@@ -23,14 +23,13 @@ So, for this week, we wanted to encourage those of you who may be following alon
 
 This will also be the last entry for December -- so have a peaceful closing of the year, and we'll see you back here in early 2027.
 
-:::: {.reading-entry}
+## Brian Dillon {#brian-dillon .reading-name .reading-entry}
 
 ::: {.reading-portrait}
 ![](../../assets/authors/brian-dillon.jpg){width=76 height=76 fig-alt=""}
 :::
 
 ::: {.reading-panel}
-## Brian Dillon {#brian-dillon .reading-name}
 
 I’ve been (re-)reading Caplan & Durvasula’s preprint [The discrete perception of continuous speech](https://www.psyarxiv.org/preprint/s4ch3/v1). It’s a really interesting read: C&D propose a perceptual framework they call Discrete Sampling that holds that listeners map continuous perceptual input into discrete categorical percepts, but critically, do so according to a stochastic sampling procedure. The picture we’re left with is one that reconciles sensitivity to subcategorical cues in speech perception with apparently categorical interpretations of the input - this is because the underlying architecture is essentially discrete and categorical but implemented via Monte Carlo sampling.
 
@@ -48,31 +47,27 @@ Caplan, S., & Durvasula, K. *The discrete perception of continuous speech*. Prep
 *Many Minds*. [Podcast archive](https://manyminds.libsyn.com).
 :::
 
-::::
 
-:::: {.reading-entry}
+## Tim Hunter {#tim-hunter .reading-name .reading-entry}
 
 ::: {.reading-portrait}
 ![](../../assets/authors/tim-hunter.jpg){width=76 height=76 fig-alt=""}
 :::
 
 ::: {.reading-panel}
-## Tim Hunter {#tim-hunter .reading-name}
 
 ::: {.reading-draft-note}
 Contribution forthcoming.
 :::
 :::
-::::
 
-:::: {.reading-entry}
+## Dave Kush {#dave-kush .reading-name .reading-entry}
 
 ::: {.reading-portrait}
 ![](../../assets/authors/dave-kush.jpg){width=76 height=76 fig-alt=""}
 :::
 
 ::: {.reading-panel}
-## Dave Kush {#dave-kush .reading-name}
 
 Brian put me on to [Many Minds](https://manyminds.libsyn.com) a while back, which I’ve burned my way through most of the episodes of. One recent episode featured an interview with Mazviita Chirimuuta. I read and plan to reread her paper “Neuromorphic computing and practical medium dependence”, which questions the feasibility of modeling and achieving “brain-like cognition” with digital computers. The paper/argument feels a bit shaggy to me at times, but it’s a fun and thought-provoking read. Ideas in here connect directly to work arguing for incorporating ‘metabolic considerations’ into evaluation of cognitive models, like the review paper by Haueis & Colaço (2026) that I read that Matt put us on to a while back.
 
@@ -90,16 +85,14 @@ Robert Caro. *The Power Broker*.
 *Many Minds*. [Podcast archive](https://manyminds.libsyn.com).
 :::
 
-::::
 
-:::: {.reading-entry}
+## Ellen Lau {#ellen-lau .reading-name .reading-entry}
 
 ::: {.reading-portrait}
 ![](../../assets/authors/ellen-lau.jpg){width=76 height=76 fig-alt=""}
 :::
 
 ::: {.reading-panel}
-## Ellen Lau {#ellen-lau .reading-name}
 
 A few weeks ago Luca Bonatti generously let me crash a workshop of people doing fascinating work on the development and representation of logical operations. One of the people I met there was David Lobina, and we started talking about the idea that not all logical operators in thought are directly expressed by language. I've been reading some of his work on connectives ([here](https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2022.962099/full) and [here](https://link.springer.com/article/10.1007/s10988-022-09359-w)), and some great papers he's recommended to me, like this one by [Bell (1996)](https://www.jstor.org/stable/2108384) laying out Frege's dilemma about how much sentence structure directly mirrors thought structure. Peripherally, I also ended up reading some of David's [older work](https://bioling.psychopen.eu/index.php/bioling/article/download/8839/8033) on different notions of recursion floating around in the linguistics and psycholinguistics literature. I have a long-term dream of eventually understanding what's going on with center/self-embedding difficulty, and the multiple uses of 'recursion' he points to are giving me some insight on things that have confused me about that literature.
 
@@ -115,31 +108,27 @@ Bell (1996). [Paper on Frege’s dilemma](https://www.jstor.org/stable/2108384).
 Ramón y Cajal. [Ten-part miniseries](https://www.youtube.com/watch?v=RM1k9rxGkYg&list=PLNBgLeqw6lxeFLS8R0ZzxzlxQvFcZ-BBQ).
 :::
 
-::::
 
-:::: {.reading-entry}
+## Laurel Perkins {#laurel-perkins .reading-name .reading-entry}
 
 ::: {.reading-portrait}
 ![](../../assets/authors/laurel-perkins.jpg){width=76 height=76 fig-alt=""}
 :::
 
 ::: {.reading-panel}
-## Laurel Perkins {#laurel-perkins .reading-name}
 
 ::: {.reading-draft-note}
 Contribution forthcoming.
 :::
 :::
-::::
 
-:::: {.reading-entry}
+## Matt Wagers {#matt-wagers .reading-name .reading-entry}
 
 ::: {.reading-portrait}
 ![](../../assets/authors/matt-wagers.jpg){width=76 height=76 fig-alt=""}
 :::
 
 ::: {.reading-panel}
-## Matt Wagers {#matt-wagers .reading-name}
 
 Feeling stimulated from attending Psychonomics back in November, I’ve been catching up on some loose ends from that meeting. One is Göttmann et al. (2026), which is about estimating model parameters of a continuous memory model (M^3) – spurred by a presentation by one of the coauthors (Gidon Frischkorn) on the difficulty of telling apart continuous v. all-or-none models of memory. For that problem, you need time-course data not just response probabilities (related R library: [bmm](https://venpopov.com/bmm/index.html); co- with Ven Popov).
 
@@ -157,16 +146,14 @@ Hautekiet, C., & Oberauer, K. (2026). Revisiting the retro-cue benefit: Why does
 Pawel, M. (2026). *California Dreams: The Making and Remaking of the University of California*. Bloomsbury. [Publisher’s page](https://www.bloomsbury.com/us/california-dreams-9781639732746/).
 :::
 
-::::
 
-:::: {.reading-entry}
+## Ming Xiang 向明 {#ming-xiang .reading-name .reading-entry}
 
 ::: {.reading-portrait}
 ![](../../assets/authors/ming-xiang.jpg){width=76 height=76 fig-alt=""}
 :::
 
 ::: {.reading-panel}
-## Ming Xiang 向明 {#ming-xiang .reading-name}
 
 I have been (re)thinking the issue of grouping/chunking linguistic information into structural units and this paper caught my eye. [Zou, Poeppel & Ding (2026)](https://www.nature.com/articles/s41593-026-02272-6#Sec41) found stronger word surprisal effects within a constituent than cross constituency boundaries. The findings raise a fundamental question: what structural constraints should we impose on the predictive mechanism? But beyond the predictive mechanism, I found the paper inspiring on two other issues.
 
@@ -181,5 +168,3 @@ Non-linguistics-wise, since I have been following lots of table-tennis games rec
 
 Zou, Poeppel & Ding (2026). [Article](https://www.nature.com/articles/s41593-026-02272-6#Sec41).
 :::
-
-::::
