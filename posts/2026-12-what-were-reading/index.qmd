@@ -101,9 +101,13 @@ On the lighter side, since I'm in Spain this year I've been taking the opportuni
 
 ::: {.reading-references role="note" aria-label="References for this contribution"}
 
-David Lobina: [connectives](https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2022.962099/full), [further work on connectives](https://link.springer.com/article/10.1007/s10988-022-09359-w), and [recursion](https://bioling.psychopen.eu/index.php/bioling/article/download/8839/8033).
+Lobina, D. J., Demestre, J., García-Albea, J. E., & Guasch, M. (2022). Unsaid thoughts: Thinking in the absence of verbal logical connectives. *Frontiers in Psychology, 13*, 962099. <https://doi.org/10.3389/fpsyg.2022.962099>
 
-Bell (1996). [Paper on Frege’s dilemma](https://www.jstor.org/stable/2108384).
+Lobina, D. J., Demestre, J., García-Albea, J. E., & Guasch, M. (2023). Default meanings: Language’s logical connectives between comprehension and reasoning. *Linguistics and Philosophy, 46*, 135–168. <https://doi.org/10.1007/s10988-022-09359-w>
+
+Bell, D. (1996). The formation of concepts and the structure of thoughts. *Philosophy and Phenomenological Research, 56*(3), 583–596. <https://doi.org/10.2307/2108384>
+
+Lobina, D. J. (2011). “A running back” and forth: A review of *Recursion and Human Language*. *Biolinguistics, 5*(1–2), 151–169. <https://doi.org/10.5964/bioling.8839>
 
 Ramón y Cajal. [Ten-part miniseries](https://www.youtube.com/watch?v=RM1k9rxGkYg&list=PLNBgLeqw6lxeFLS8R0ZzxzlxQvFcZ-BBQ).
 :::
@@ -166,5 +170,5 @@ Non-linguistics-wise, since I have been following lots of table-tennis games rec
 
 ::: {.reading-references role="note" aria-label="References for this contribution"}
 
-Zou, Poeppel & Ding (2026). [Article](https://www.nature.com/articles/s41593-026-02272-6#Sec41).
+Zou, J., Poeppel, D., & Ding, N. (2026). Constituent-constrained word prediction during language comprehension. *Nature Neuroscience, 29*(6), 1498–1509. <https://doi.org/10.1038/s41593-026-02272-6>
 :::
