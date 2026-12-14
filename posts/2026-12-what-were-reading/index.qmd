@@ -31,32 +31,13 @@ This will also be the last entry for December -- so have a peaceful closing of t
 ::: {.reading-panel}
 ## Brian Dillon {#brian-dillon .reading-name}
 
-:::::: {.reading-passage}
-
-::::: {.reading-text}
-I’ve been (re-)reading Caplan & Durvasula’s preprint The discrete perception of continuous speech. It’s a really interesting read: C&D propose a perceptual framework they call Discrete Sampling that holds that listeners map continuous perceptual input into discrete categorical percepts, but critically, do so according to a stochastic sampling procedure. The picture we’re left with is one that reconciles sensitivity to subcategorical cues in speech perception with apparently categorical interpretations of the input - this is because the underlying architecture is essentially discrete and categorical but implemented via Monte Carlo sampling.
+I’ve been (re-)reading Caplan & Durvasula’s preprint [The discrete perception of continuous speech](https://www.psyarxiv.org/preprint/s4ch3/v1). It’s a really interesting read: C&D propose a perceptual framework they call Discrete Sampling that holds that listeners map continuous perceptual input into discrete categorical percepts, but critically, do so according to a stochastic sampling procedure. The picture we’re left with is one that reconciles sensitivity to subcategorical cues in speech perception with apparently categorical interpretations of the input - this is because the underlying architecture is essentially discrete and categorical but implemented via Monte Carlo sampling.
 
 Lots to like here IMHO, but here’s one reason it’s circled back around to the top of my reading list: I’ve been sweet on what RT responses in judgment tasks can tell us for a while now, and one of the things I like most about this paper is how it links that (clear, reliable, replicable, etc. etc.) behavioral footprint in a principled way to the entropy of the internal distribution over the underlying categorical states. One of the things I really liked is that they show that this really has to be linked to the entropy of the internal representational states and not entropy over the behavioral responses in the task.
 
 I think this one is a really really cool article and I feel it opens up some exciting new research directions.
-:::::
 
-::::: {.reading-reference role="note" aria-label="Reading references"}
-Caplan, S., & Durvasula, K. *The discrete perception of continuous speech*. Preprint. [Read the preprint](https://www.psyarxiv.org/preprint/s4ch3/v1).
-:::::
-::::::
-
-:::::: {.reading-passage}
-
-::::: {.reading-text}
-(More broadly - for a while now I have absolutely been loving the Many Minds podcast, and I can’t recommend it highly enough. Apologies to anyone who’s had the misfortune of having me talk their ear off about how good it is.)
-:::::
-
-::::: {.reading-reference role="note" aria-label="Reading references"}
-*Many Minds*. [Podcast archive](https://manyminds.libsyn.com).
-:::::
-::::::
-
+(More broadly - for a while now I have absolutely been loving the [Many Minds](https://manyminds.libsyn.com) podcast, and I can’t recommend it highly enough. Apologies to anyone who’s had the misfortune of having me talk their ear off about how good it is.)
 :::
 ::::
 
@@ -69,7 +50,9 @@ Caplan, S., & Durvasula, K. *The discrete perception of continuous speech*. Prep
 ::: {.reading-panel}
 ## Tim Hunter {#tim-hunter .reading-name}
 
-Lorem ipsum dolor.
+::: {.reading-draft-note}
+Contribution forthcoming.
+:::
 :::
 ::::
 
@@ -82,7 +65,9 @@ Lorem ipsum dolor.
 ::: {.reading-panel}
 ## Dave Kush {#dave-kush .reading-name}
 
-Lorem ipsum dolor.
+Brian put me on to [Many Minds](https://manyminds.libsyn.com) a while back, which I’ve burned my way through most of the episodes of. One recent episode featured an interview with Mazviita Chirimuuta. I read and plan to reread her paper “Neuromorphic computing and practical medium dependence”, which questions the feasibility of modeling and achieving “brain-like cognition” with digital computers. The paper/argument feels a bit shaggy to me at times, but it’s a fun and thought-provoking read. Ideas in here connect directly to work arguing for incorporating ‘metabolic considerations’ into evaluation of cognitive models, like the review paper by Haueis & Colaço (2026) that I read that Matt put us on to a while back.
+
+Outside of work I’ve been working my way through Robert Caro’s classic, The Power Broker, about Robert Moses’ Machiavellian multi-decade reign over public works in New York City and State. The book is a fantastic read (and a fantastic doorstop), but it’s slow-going because of Caro’s unrelenting commitment to detail.
 :::
 ::::
 
@@ -95,7 +80,9 @@ Lorem ipsum dolor.
 ::: {.reading-panel}
 ## Ellen Lau {#ellen-lau .reading-name}
 
-Lorem ipsum dolor.
+A few weeks ago Luca Bonatti generously let me crash a workshop of people doing fascinating work on the development and representation of logical operations. One of the people I met there was David Lobina, and we started talking about the idea that not all logical operators in thought are directly expressed by language. I've been reading some of his work on connectives ([here](https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2022.962099/full) and [here](https://link.springer.com/article/10.1007/s10988-022-09359-w)), and some great papers he's recommended to me, like this one by [Bell (1996)](https://www.jstor.org/stable/2108384) laying out Frege's dilemma about how much sentence structure directly mirrors thought structure. Peripherally, I also ended up reading some of David's [older work](https://bioling.psychopen.eu/index.php/bioling/article/download/8839/8033) on different notions of recursion floating around in the linguistics and psycholinguistics literature. I have a long-term dream of eventually understanding what's going on with center/self-embedding difficulty, and the multiple uses of 'recursion' he points to are giving me some insight on things that have confused me about that literature.
+
+On the lighter side, since I'm in Spain this year I've been taking the opportunity to study a bit on the life and work of the great neuroscientist Ramon y Cajal; there's a lovely old [10-part miniseries](https://www.youtube.com/watch?v=RM1k9rxGkYg&list=PLNBgLeqw6lxeFLS8R0ZzxzlxQvFcZ-BBQ) on his life that's a good training for my limited Spanish. I think a lot these days about why the neural net metaphor for the brain became so dominant, and as a number of people have pointed out, there's something strange about that having happened right after Ramon y Cajal famously waged a successful and Nobel-prize-winning battle against pretty much the same idea at the physical level, showing that neurons do not fuse together to form a continuous net. This has made me curious about whether anywhere in his writing Cajal speculated about neuron-to-neuron communication and/or single-neuron computation–not being contaminated by the neural-net orthodoxy that emerged in neuroscience soon after.
 :::
 ::::
 
@@ -108,7 +95,9 @@ Lorem ipsum dolor.
 ::: {.reading-panel}
 ## Laurel Perkins {#laurel-perkins .reading-name}
 
-Lorem ipsum dolor.
+::: {.reading-draft-note}
+Contribution forthcoming.
+:::
 :::
 ::::
 
@@ -121,40 +110,11 @@ Lorem ipsum dolor.
 ::: {.reading-panel}
 ## Matt Wagers {#matt-wagers .reading-name}
 
-:::::: {.reading-passage}
+Feeling stimulated from attending Psychonomics back in November, I’ve been catching up on some loose ends from that meeting. One is Göttmann et al. (2026), which is about estimating model parameters of a continuous memory model (M^3) – spurred by a presentation by one of the coauthors (Gidon Frischkorn) on the difficulty of telling apart continuous v. all-or-none models of memory. For that problem, you need time-course data not just response probabilities (related R library: [bmm](https://venpopov.com/bmm/index.html); co- with Ven Popov).
 
-::::: {.reading-text}
-I’ve been catching up on some loose ends from Psychonomics back in November. One is Göttmann et al. (2026), which is about estimating model parameters of a continuous memory model (M^3) – spurred by a presentation by one of the coauthors (Gidon Frischkorn) on the difficulty of telling apart continuous v. all-or-none models of memory. For that problem, you need time-course data not just response probabilities. Frischkorn also walked through what looks like a really useful R package for simulation and estimation (bmm; co- with Ven Popov).
-:::::
+Elsewhere in the Oberauer-verse, I’ve been pondering Hautekiet & Oberauer (2026), a recent paper investigating the protective advantage of focus-of-attention. (Santa Cruz Ph.D. student Yumi Romano clued me into this paper). It is part of the retro-cue literature, which I’ve wanted to understand better. Their findings point to a role for FoA guarding the encoding against both time-to-decay and interference (at test). The fortification to interference, specifically, doesn’t accrue for *verbal* WM in their paradigm (here, word to spatial position binding). Something to chew over in thinking about how/whether it’s applicable to language, which demands rather different kinds of word-to-position bindings!
 
-::::: {.reading-reference role="note" aria-label="Reading references"}
-Göttmann, J., Frischkorn, G. T., Oberauer, K., Schaefer, S. B., & Schubert, A. L. (2026). Modeling individual differences in working memory: Subject-level parameter recovery within the Memory Measurement Model framework (M3). *Journal of Mathematical Psychology, 131*, 103015. <https://doi.org/10.1016/j.jmp.2026.103015>
-
-**Software mentioned:** Frischkorn, G. T., & Popov, V. *bmm: Bayesian Measurement Modeling*. [Package documentation](https://venpopov.com/bmm/).
-:::::
-::::::
-
-:::::: {.reading-passage}
-
-::::: {.reading-text}
-Elsewhere in the Oberauer-verse, I got clued in by Yumi Romano – a Ph.D. student here at Santa Cruz – to Hautekiet & Oberauer (2026), a recent paper investigating the protective advantage of focus-of-attention. This is part of the retro-cue literature, which I’ve wanted to understand better. Their findings point to a role for FoA guarding the encoding against time-to-decay and interference (at test).. The fortification to interference, specifically, doesn’t accrue for *verbal* WM in their paradigm (here, word to spatial position binding). Something to chew over in thinking about how/whether it’s applicable to language!
-:::::
-
-::::: {.reading-reference role="note" aria-label="Reading references"}
-Hautekiet, C., & Oberauer, K. (2026). Revisiting the retro-cue benefit: Why does focusing attention result in improved memory performance? *Journal of Experimental Psychology: Human Perception and Performance, 52*(9), 1107–1126. <https://doi.org/10.1037/xhp0001428>
-:::::
-::::::
-
-:::::: {.reading-passage}
-
-::::: {.reading-text}
-Outside of ‘work’, I've been talking to everyone about Miriam Pawel’s excellent new history of the University of California: California Dreams. It’s about more than just the institution, and has been a great perspective from which to learn about the history of the state, including sectional differences and the power of farm labor.
-:::::
-
-::::: {.reading-reference role="note" aria-label="Reading references"}
-Pawel, M. (2026). *California Dreams: The Making and Remaking of the University of California*. Bloomsbury. [Publisher’s page](https://www.bloomsbury.com/us/california-dreams-9781639732746/).
-:::::
-::::::
+Outside of ‘work’, I've been talking to everyone about Miriam Pawel’s excellent new history of the University of California: [California Dreams](https://bookshop.org/p/books/california-dreams-the-making-and-remaking-of-the-university-of-california-miriam-pawel/73aac01bf5a359fb). It’s about more than just the institution, and has been a great perspective from which to learn about the history of the state, including sectional differences and the power of farm labor.
 :::
 ::::
 
@@ -167,6 +127,26 @@ Pawel, M. (2026). *California Dreams: The Making and Remaking of the University 
 ::: {.reading-panel}
 ## Ming Xiang 向明 {#ming-xiang .reading-name}
 
-Lorem ipsum dolor.
+I have been (re)thinking the issue of grouping/chunking linguistic information into structural units and this paper caught my eye. [Zou, Poeppel & Ding (2026)](https://www.nature.com/articles/s41593-026-02272-6#Sec41) found stronger word surprisal effects within a constituent than cross constituency boundaries. The findings raise a fundamental question: what structural constraints should we impose on the predictive mechanism? But beyond the predictive mechanism, I found the paper inspiring on two other issues.
+
+One thought is that, the authors themselves also alluded to this, the word surprisal effect may be used as a tool to probe the question of “chunking unit”. If the word surprisal effect is stronger inside a chunk than across chunk boundaries, the strength of the surprisal effect could potentially help identify the “chunking unit” or “chunking size” in online comprehension. It is an old idea that we "chunk" or "compress" linguistic input for more efficient processing. But even basic questions, such as what the unit of compression is, remain poorly understood. Constituents are intuitive candidate units for the chunking operation. But sentences contain many nested constituents, and it is not clear which of them matter more/most. This paper offers an interesting approach to think about the question. The major boundaries tested in this study are sentence boundaries and the subject–predicate boundary. One could imagine applying the same experimental logic to other boundary types. The outcome may be a continuum of boundary strength.
+
+The effect at the subject-predicate boundary is particularly interesting to me. An alternative interpretation here is that this reflects something unique about subjects, instead of chunking in general. On the hypothesis that external arguments are introduced not by the verb but by additional layers of structure (e.g., little v),  the structural relation between an external argument and a verb is not as close as the relation between an internal argument and the verb. That might explain the weaker surprisal effect at the subject–predicate boundary compared with words inside the VP. It would be interesting to compare different types of subjects, e.g. agentive vs. non-agentive subjects, unergative vs. unaccusative subjects, etc.
+
+Non-linguistics-wise, since I have been following lots of table-tennis games recently, I have been intrigued by the parallels between playing table tennis and linguistic processing :) It is a sport that requires making split-second decisions (cf. the speed of linguistic processing), coordinating predictive judgments about how the opponent will act (cf. predictive processing and pragmatic inferences about conversational partners), and observing the spin, speed, power, and trajectory of the ball (cf. processing perceptual linguistic input), while simultaneously planning a response by putting together the footwork and the muscle-chain coordination of the leg, back, arm, wrist, and hand (cf. speech planning and motor control). Some people may say this is just muscle memory for athletes, but it feels like much more than that. Surprisingly (or maybe not so surprisingly), I couldn't find much discussion of this though.
 :::
 ::::
+
+## References
+
+Caplan, S., & Durvasula, K. *The discrete perception of continuous speech*. Preprint. [Read the preprint](https://www.psyarxiv.org/preprint/s4ch3/v1).
+
+Chirimuuta, M. (2026). Neuromorphic computing and practical medium dependence. Philosophy of AI, 2, 43-60.
+
+Göttmann, J., Frischkorn, G. T., Oberauer, K., Schaefer, S. B., & Schubert, A. L. (2026). Modeling individual differences in working memory: Subject-level parameter recovery within the Memory Measurement Model framework (M3). Journal of Mathematical Psychology, 131, 103015.
+
+Haueis, P., & Colaço, D. (2026). Metabolic considerations for cognitive modeling. Behavioral and Brain Sciences, 49, e453.
+
+Hautekiet, C., & Oberauer, K. (2026). Revisiting the retro-cue benefit: Why does focusing attention result in improved memory performance? Journal of Experimental Psychology: Human Perception and Performance, 52(9), 1107–1126. https://doi.org/10.1037/xhp0001428
+
+Pawel, M. (2026). *California Dreams: The Making and Remaking of the University of California*. Bloomsbury. [Publisher’s page](https://www.bloomsbury.com/us/california-dreams-9781639732746/).
