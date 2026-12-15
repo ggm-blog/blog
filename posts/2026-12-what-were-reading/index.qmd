@@ -11,7 +11,7 @@ author:
   - ming-xiang
 date: 2026-12-15
 categories: [what we're reading]
-draft: true
+draft: false
 toc: true
 css: reading.css
 include-after-body: editorial-byline.html
@@ -19,7 +19,7 @@ include-after-body: editorial-byline.html
 
 We've all enjoyed getting this blog launched with a few chunky posts; but we've especially enjoyed the lively comment threads.
 
-So, for this week, we wanted to encourage those of you who may be following along to chime in, if you like, and share something you've been reading lately. Be it recent research, or a classic: whatever is making you think, or just enjoy yourself. We lead off below.
+So, for this week, we wanted to encourage those of you who may be following along to chime in, if you like, and **share something you've been reading lately**. Recent research or a classic, whatever is making you think, or just enjoy yourself. We lead off below.
 
 This will also be the last entry for December -- so have a peaceful closing of the year, and we'll see you back here in early 2027.
 
