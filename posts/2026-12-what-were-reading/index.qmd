@@ -56,9 +56,20 @@ Caplan, S., & Durvasula, K. *The discrete perception of continuous speech*. Prep
 
 ::: {.reading-panel}
 
-::: {.reading-draft-note}
-Contribution forthcoming.
+I've just read [Harman 1963](https://doi.org/10.2307/411954), "Generative Grammars without Transformational Rules: A Defense of Phrase Structure". It's essentially a critique, and rejection, of Chomsky's arguments for adopting transformational grammars rather than phrase structure grammars. Harman raises a handful of seemingly quite independent issues (some of which just hinge on some not-obviously-very-interesting definitional decisions about what counts as a "phrase structure grammar"), but the one thread that I find the most interesting, and which led me to this paper, is the issue of discontinuous constituents. Although Harman doesn't spend an awful lot of time on this issue (which makes me wonder how central the issue was thought to be in 1963), in practice it seems that the desire to treat certain discontinuous strings of words as a constituent is the main thing that people generally lean on as motivation for transformations: for example, we want to say that, in the derivation of 'call him up', 'call' and 'up' form a constituent at some level of analysis, so we posit a level of analysis where it's '[[call him] up]', despite the fact that the constituency here "clashes" with the surface word order. Same for, say, 'John seems to sleep' and '[seems [John to sleep]]'. Transformations are essentially the tool that Chomsky introduces to resolve this clash, namely an operation that transforms a tree satisfying constituency desiderata into another tree satisfying word-order desiderata. One of Harman's points is just that the clash can be resolved in other ways too, by allowing for a somewhat less transparent (though still somehow systematic) relationship between the tree satisfying constituency desiderata and the surface word-order: the second tree (surface structure) is not logically necessary.
+
+This is essentially the same point that has been made many times over, for example in the literature on Bach's wrap operations (Bach 1979) and on "multi-component" grammar formalisms (Seki 1991, Clark 2014). And Harman cites a Yngve 1960 paper, from which he apparently adopts the mechanism he uses for discontinuous constituents. And there are a few places where Chomsky seems to recognize that there's the logical possibility of "extend[ing] the notions of phrase structure to account for discontinuities" (Chomsky 1957, p.41 footnote; see also Chomsky 1956, p.117), but basically rejects the idea out of hand. Given all this, it's interesting how underappreciated (I think) it is these days that movement transformations can be seen as essentially a way of dealing with the challenge of discontinuous constituents.
 :::
+
+::: {.reading-references role="note" aria-label="References for this contribution"}
+
+Harman, G. H. (1963). Generative Grammars without Transformation Rules: A Defense of Phrase Structure. *Language, 39*(4), 597–616. https://doi.org/10.2307/411954
+
+Bach, E. (1979). Control in Montague Grammar. *Linguistic Inquiry, 10*(4), 515–531.
+
+Seki, H. et al. (1991). On multiple context-free grammars. *Theoretical Computer Science, 88*(2), 191–229. https://doi.org/10.1016/0304-3975(91)90374-B
+
+Clark, A. (2014). An introduction to multiple context free grammars for linguists. https://alexc17.github.io/papers/mcfgsforlinguists.pdf
 :::
 
 ## Dave Kush {#dave-kush .reading-name .reading-entry}
@@ -69,7 +80,7 @@ Contribution forthcoming.
 
 ::: {.reading-panel}
 
-Brian put me on to [Many Minds](https://manyminds.libsyn.com) a while back, which I’ve burned my way through most of the episodes of. One recent episode featured an interview with Mazviita Chirimuuta. I read and plan to reread her paper “Neuromorphic computing and practical medium dependence”, which questions the feasibility of modeling and achieving “brain-like cognition” with digital computers. The paper/argument feels a bit shaggy to me at times, but it’s a fun and thought-provoking read. Ideas in here connect directly to work arguing for incorporating ‘metabolic considerations’ into evaluation of cognitive models, like the review paper by Haueis & Colaço (2026) that I read that Matt put us on to a while back.
+Brian put me on to [Many Minds](https://manyminds.libsyn.com) a while back, which I’ve burned my way through most of the episodes of. One recent episode featured an interview with Mazviita Chirimuuta. I read and plan to reread her paper “Neuromorphic computing and practical medium dependence”, which questions the feasibility of modeling and achieving “brain-like cognition” with digital computers. The paper/argument feels a bit shaggy to me at times, but it’s a fun and thought-provoking read. Ideas in here connect directly to work arguing for incorporating ‘metabolic considerations’ into evaluation of cognitive models, like the review paper by Haueis & Colaço (2026) that Matt put us on to a while back.
 
 Outside of work I’ve been working my way through Robert Caro’s classic, The Power Broker, about Robert Moses’ Machiavellian multi-decade reign over public works in New York City and State. The book is a fantastic read (and a fantastic doorstop), but it’s slow-going because of Caro’s unrelenting commitment to detail.
 :::
@@ -80,7 +91,7 @@ Chirimuuta, M. (2026). Neuromorphic computing and practical medium dependence. P
 
 Haueis, P., & Colaço, D. (2026). Metabolic considerations for cognitive modeling. Behavioral and Brain Sciences, 49, e453.
 
-Robert Caro. *The Power Broker*.
+Caro, R. A. (1974). *The power broker: Robert Moses and the fall of New York*. Alfred A. Knopf.
 
 *Many Minds*. [Podcast archive](https://manyminds.libsyn.com).
 :::
@@ -121,9 +132,14 @@ Ramón y Cajal. [Ten-part miniseries](https://www.youtube.com/watch?v=RM1k9rxGkY
 
 ::: {.reading-panel}
 
-::: {.reading-draft-note}
-Contribution forthcoming.
+Motivated in part by teaching graduate language acquisition this quarter, I’ve been slowly working my way through Liz Spelke’s (2022) book [*What Babies Know: Core Knowledge and Composition*](https://doi.org/10.1093/oso/9780190618247.001.0001). This is a thoroughly enjoyable read, a really well-written survey of the current state-of-the-art in findings in infant core cognition. Spelke presents these findings in the context of broader nativism/empiricism debates in various areas of the field and draws connections with analogous findings and debates in non-human animal cognition, which I always find really useful and compelling when I’m trying to present these debates to students. (Another fun read that I’ve come back to every time I’ve taught this class recently is [Wang & Feigenson 2019](https://doi.org/10.1162/opmi_a_00028), “Is Empiricism Innate?”.) For those who are skeptical about how we can study the minds of other people, including very young people who can’t tell us about their mental lives, here are loads of case studies showing how we’ve gradually refined our methods for doing exactly this over the last century, and why it is that these findings can be taken to bear on questions of innateness vs. learning. Just a refreshing reminder about the ways that productive, interesting conversations about these questions can still take place in cognitive science today.
 :::
+
+::: {.reading-references role="note" aria-label="References for this contribution"}
+
+Spelke, E. S. (2022). *What babies know: Core knowledge and composition*. Oxford University Press. https://doi.org/10.1093/oso/9780190618247.001.0001
+
+Wang, J. & Feigenson, L. (2019). "Is Empiricism Innate? Preference for Nurture Over Nature in People’s Beliefs About the Origins of Human Knowledge." *Open Mind, 3*, 89–100. https://doi.org/10.1162/opmi_a_00028
 :::
 
 ## Matt Wagers {#matt-wagers .reading-name .reading-entry}
